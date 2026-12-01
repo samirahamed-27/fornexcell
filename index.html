@@ -14,7 +14,7 @@
   <header class="site-header reveal-on-tape" id="siteHeader">
     <div class="container-wide">
       <nav class="navbar" aria-label="Main Navigation">
-        <a href="index.html" class="nav-brand">
+        <a href="#home" class="nav-brand" data-section="home">
           <div class="nav-logo-box">
             <img src="images/logo.png" alt="NexCell Logo" width="36" height="36">
           </div>
@@ -22,16 +22,16 @@
         </a>
 
         <ul class="nav-links">
-          <li><a href="index.html" class="nav-link active">Home</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="events.html" class="nav-link">Events</a></li>
-          <li><a href="team.html" class="nav-link">Team</a></li>
-          <li><a href="reviews.html" class="nav-link">Reviews</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#events" class="nav-link" data-section="events">Events</a></li>
+          <li><a href="#team" class="nav-link" data-section="team">Team</a></li>
+          <li><a href="#reviews" class="nav-link" data-section="reviews">Reviews</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
         </ul>
 
         <div class="nav-actions">
-          <a href="reviews.html" class="btn-brutal nav-cta-btn">Leave a Review ★</a>
+          <a href="#submit" class="btn-brutal nav-cta-btn">Leave a Review ★</a>
           <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
             <span></span>
             <span></span>
@@ -44,17 +44,19 @@
     <!-- Mobile Drawer -->
     <div class="mobile-drawer" id="mobileDrawer">
       <ul>
-        <li><a href="index.html" class="nav-link active">Home</a></li>
-        <li><a href="about.html" class="nav-link">About Us</a></li>
-        <li><a href="events.html" class="nav-link">Events &amp; Ideathons</a></li>
-        <li><a href="team.html" class="nav-link">Builders &amp; Team</a></li>
-        <li><a href="reviews.html" class="nav-link">Student Reviews</a></li>
-        <li><a href="contact.html" class="nav-link">Contact &amp; Location</a></li>
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About Us</a></li>
+        <li><a href="#events" class="nav-link" data-section="events">Events &amp; Ideathons</a></li>
+        <li><a href="#team" class="nav-link" data-section="team">Builders &amp; Team</a></li>
+        <li><a href="#reviews" class="nav-link" data-section="reviews">Student Reviews</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact &amp; Location</a></li>
       </ul>
     </div>
   </header>
 
   <main>
+    <!-- ==================== PAGE 1: HOME ==================== -->
+    <div id="home" class="scroll-page" data-section="home">
     <!-- ==================== HERO SECTION (EXCLUSIVE MONUMENTAL NEXCELL HERO) ==================== -->
     <div class="hero-pinned-wrapper" id="heroPinnedWrapper">
       <section class="hero-section monumental-hero" id="hero">
@@ -202,7 +204,7 @@
 
         <!-- WIDE HERO NAVIGATION PORTALS -->
         <div class="hero-portals-grid">
-          <a href="about.html" class="portal-card brutal-box">
+          <a href="#about" class="portal-card brutal-box">
             <div class="portal-header">
               <span class="portal-tag bg-yellow">THE BLUEPRINT</span>
               <span class="portal-arrow">➔</span>
@@ -211,7 +213,7 @@
             <p class="portal-desc">Our story, the 4 pillars, and the 5-stage 0→1 pipeline.</p>
           </a>
 
-          <a href="events.html" class="portal-card brutal-box">
+          <a href="#events" class="portal-card brutal-box">
             <div class="portal-header">
               <span class="portal-tag bg-red">GATHERINGS</span>
               <span class="portal-arrow">➔</span>
@@ -220,7 +222,7 @@
             <p class="portal-desc">Mirai 0→1 flagship, winners podium, and speaker sessions.</p>
           </a>
 
-          <a href="team.html" class="portal-card brutal-box">
+          <a href="#team" class="portal-card brutal-box">
             <div class="portal-header">
               <span class="portal-tag bg-blue">THE SQUAD</span>
               <span class="portal-arrow">➔</span>
@@ -229,7 +231,7 @@
             <p class="portal-desc">Meet leadership, tech developers, and creative minds.</p>
           </a>
 
-          <a href="reviews.html" class="portal-card brutal-box">
+          <a href="#reviews" class="portal-card brutal-box">
             <div class="portal-header">
               <span class="portal-tag bg-yellow">COMMUNITY</span>
               <span class="portal-arrow">➔</span>
@@ -238,7 +240,7 @@
             <p class="portal-desc">Honest takes from participants and review submission.</p>
           </a>
 
-          <a href="contact.html" class="portal-card brutal-box">
+          <a href="#contact" class="portal-card brutal-box">
             <div class="portal-header">
               <span class="portal-tag bg-black" style="color: #fff;">BANGALORE</span>
               <span class="portal-arrow">➔</span>
@@ -249,7 +251,1502 @@
         </div>
       </div>
     </section>
+    </div><!-- /#home -->
+
+    <!-- ==================== PAGE 2: ABOUT US ==================== -->
+    <section id="about" class="scroll-page page-scroll-section" data-section="about">
+      <div class="container">
+        <div class="page-chapter-bar">
+          <span>SECTION 02 // THE BLUEPRINT</span>
+          <span class="chapter-pill">ABOUT NEXCELL</span>
+        </div>
+
+        <div class="section-head" style="margin-bottom: 24px;">
+          <span class="section-tag">The Blueprint</span>
+          <h2 class="section-title">
+            WE DON'T TEACH <span class="highlight-red">ENTREPRENEURSHIP.</span><br>
+            WE <span class="highlight-yellow">DO</span> IT.
+          </h2>
+          <p class="section-desc" style="font-size: 1.25rem;">
+            NexCell is the premier Entrepreneurship Club of Rathinam Institute of Technology &amp; Mirai School of Technology, Bangalore. We foster <strong>innovation</strong>, <strong>leadership</strong>, and the <strong>startup spirit</strong> among students.
+          </p>
+        </div>
+
+        <div class="hero-grid" style="margin-top: 40px; margin-bottom: 60px;">
+          <div class="brutal-box" style="padding: 36px; background: var(--color-white);">
+            <span class="badge-brutal badge-blue" style="margin-bottom: 14px;">WHO WE ARE</span>
+            <h3 style="font-size: 1.8rem; font-weight: 800; text-transform: uppercase; margin-bottom: 16px;">
+              A Campus Launchpad for Fearless Builders
+            </h3>
+            <p style="font-size: 1.05rem; line-height: 1.7; margin-bottom: 18px; color: #222;">
+              Most college programs treat startups as an academic thesis — endless slide decks and textbook case studies. At <strong>NexCell</strong>, we believe entrepreneurship is a contact sport. You don’t learn to build a product by reading about it; you learn by identifying painful problems, hacking prototypes in 48 hours, and pitching to real founders.
+            </p>
+            <p style="font-size: 1.05rem; line-height: 1.7; color: #222;">
+              Headquartered at <strong>Mirai School of Technology</strong> on the Rathinam Bangalore campus, we provide the physical infrastructure, founder mentorship network, and venture-grade arena required to turn raw passion into investable ventures.
+            </p>
+          </div>
+
+          <div class="brutal-box" style="padding: 20px; background: var(--color-yellow);">
+            <div class="hero-image-frame" style="height: 340px;">
+              <img src="images/hero_networking.jpg" alt="NexCell Event Networking Session" style="height: 100%; object-fit: cover;">
+            </div>
+            <div style="margin-top: 16px; font-family: var(--font-mono); font-weight: 700; font-size: 0.85rem; text-align: center;">
+              ⚡ LIVE NETWORKING &amp; MENTORSHIP AT NEXCELL ARENAS
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 PILLARS DEEP DIVE -->
+      <div class="pillars-section" style="padding-top: 40px; padding-bottom: 50px;">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag">Core Tenets</span>
+            <h2 class="section-title">THE FOUR PILLARS OF <span class="highlight-blue">NEXCELL</span></h2>
+            <p class="section-desc">Every program, hackathon, and masterclass we run is anchored in these four practical pillars.</p>
+          </div>
+
+          <div class="pillars-grid">
+            <div class="pillar-card" style="background: var(--color-white);">
+              <span class="pillar-number">01</span>
+              <div>
+                <h3 class="pillar-title">Real-World Problem Solving</h3>
+                <p class="pillar-desc">
+                  We reject imaginary problems. Students work on industry-vetted problem statements across climate tech, AI workflows, logistics, education, and consumer products. We train students to validate demand before writing a single line of code.
+                </p>
+              </div>
+              <span class="pillar-badge">Market Validation</span>
+            </div>
+
+            <div class="pillar-card" style="background: var(--color-white);">
+              <span class="pillar-number">02</span>
+              <div>
+                <h3 class="pillar-title">Design-Driven Innovation</h3>
+                <p class="pillar-desc">
+                  A great technical solution fails if nobody can use it. We integrate deep design thinking, user persona journeys, interface friction elimination, and rapid customer feedback loops from day zero.
+                </p>
+              </div>
+              <span class="pillar-badge">User Obsession</span>
+            </div>
+
+            <div class="pillar-card" style="background: var(--color-white);">
+              <span class="pillar-number">03</span>
+              <div>
+                <h3 class="pillar-title">Prototype-First Approach</h3>
+                <p class="pillar-desc">
+                  Slides don't impress customers; working demos do. NexCell members leverage modern generative AI tooling, full-stack frameworks, and rapid API orchestration to deploy functional MVPs in hours instead of months.
+                </p>
+              </div>
+              <span class="pillar-badge">Speed to Execution</span>
+            </div>
+
+            <div class="pillar-card" style="background: var(--color-white);">
+              <span class="pillar-number">04</span>
+              <div>
+                <h3 class="pillar-title">Pitch Like A Founder</h3>
+                <p class="pillar-desc">
+                  Communicating complex technical systems into compelling value propositions is an essential founder superpower. We train students in storytelling, unit economics, TAM/SAM sizing, and Shark-Tank-style defense.
+                </p>
+              </div>
+              <span class="pillar-badge">Capital Readiness</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- THE 5-STAGE FOUNDER PIPELINE -->
+      <div style="padding: 50px 0;">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag">Our Playbook</span>
+            <h2 class="section-title">THE NEXCELL <span class="highlight-yellow">0→1 PIPELINE</span></h2>
+            <p class="section-desc">How an idea transforms from a campus napkin sketch to a venture-backed reality.</p>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px;">
+            <div class="brutal-box" style="padding: 24px; background: var(--color-white);">
+              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-red); margin-bottom: 8px;">STEP 01</div>
+              <h4 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px;">Ideation</h4>
+              <p style="font-size: 0.9rem; color: #444;">Uncovering high-friction problems through domain audits and consumer pain points.</p>
+            </div>
+
+            <div class="brutal-box" style="padding: 24px; background: var(--color-yellow);">
+              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-black); margin-bottom: 8px;">STEP 02</div>
+              <h4 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px;">Validation</h4>
+              <p style="font-size: 0.9rem; color: #222;">Conducting user interviews, smoke tests, and customer discovery surveys.</p>
+            </div>
+
+            <div class="brutal-box" style="padding: 24px; background: var(--color-blue);">
+              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-black); margin-bottom: 8px;">STEP 03</div>
+              <h4 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px;">Prototyping</h4>
+              <p style="font-size: 0.9rem; color: #111;">Building clickable MVPs, codebases, and AI-powered product demos in 48-hour sprints.</p>
+            </div>
+
+            <div class="brutal-box" style="padding: 24px; background: var(--color-red);">
+              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-black); margin-bottom: 8px;">STEP 04</div>
+              <h4 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px;">Shark Arena</h4>
+              <p style="font-size: 0.9rem; color: #111;">Pitching live to industry leaders, angel investors, and venture founders under pressure.</p>
+            </div>
+
+            <div class="brutal-box" style="padding: 24px; background: var(--color-black); color: var(--color-white);">
+              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-yellow); margin-bottom: 8px;">STEP 05</div>
+              <h4 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px; color: var(--color-white);">Incubation</h4>
+              <p style="font-size: 0.9rem; color: #ccc;">Securing micro-grants, legal structuring, and fast-tracked accelerator referrals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPARISON TABLE -->
+      <div style="padding: 50px 0;">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag">Why We Are Different</span>
+            <h2 class="section-title">ORDINARY CLUBS VS <span class="highlight-red">NEXCELL</span></h2>
+            <p class="section-desc">See why hundreds of ambitious engineering and design students choose NexCell.</p>
+          </div>
+
+          <div class="brutal-box" style="overflow-x: auto; background: var(--color-white);">
+            <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 1rem;">
+              <thead>
+                <tr style="background: var(--color-black); color: var(--color-white); font-family: var(--font-mono); font-size: 0.85rem;">
+                  <th style="padding: 18px 24px; border: var(--border-thin);">DIMENSION</th>
+                  <th style="padding: 18px 24px; border: var(--border-thin);">GENERIC COLLEGE CLUBS</th>
+                  <th style="padding: 18px 24px; border: var(--border-thin); background: var(--color-yellow); color: var(--color-black);">NEXCELL CLUB</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="padding: 18px 24px; font-weight: 800; border: var(--border-thin);">Format</td>
+                  <td style="padding: 18px 24px; border: var(--border-thin); color: #666;">Boring classroom lectures &amp; theoretical PPTs</td>
+                  <td style="padding: 18px 24px; font-weight: 700; border: var(--border-thin); background: #fffde7;">Hands-on hackathons, live MVPs &amp; pitch battles</td>
+                </tr>
+                <tr>
+                  <td style="padding: 18px 24px; font-weight: 800; border: var(--border-thin);">Guest Speakers</td>
+                  <td style="padding: 18px 24px; border: var(--border-thin); color: #666;">Motivational influencers with generic advice</td>
+                  <td style="padding: 18px 24px; font-weight: 700; border: var(--border-thin); background: #fffde7;">Scale-stage founders (e.g. Ankur Jain of Sunstone &amp; Hostelfund)</td>
+                </tr>
+                <tr>
+                  <td style="padding: 18px 24px; font-weight: 800; border: var(--border-thin);">Deliverables</td>
+                  <td style="padding: 18px 24px; border: var(--border-thin); color: #666;">Theoretical business plan PDFs</td>
+                  <td style="padding: 18px 24px; font-weight: 700; border: var(--border-thin); background: #fffde7;">Functional software / hardware prototypes built with modern AI stacks</td>
+                </tr>
+                <tr>
+                  <td style="padding: 18px 24px; font-weight: 800; border: var(--border-thin);">Community</td>
+                  <td style="padding: 18px 24px; border: var(--border-thin); color: #666;">Inactive WhatsApp groups</td>
+                  <td style="padding: 18px 24px; font-weight: 700; border: var(--border-thin); background: #fffde7;">39+ core builders actively shipping projects together</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA BANNER -->
+      <div style="padding: 40px 0 80px;">
+        <div class="container">
+          <div class="brutal-box" style="background: var(--color-blue); padding: 48px; text-align: center;">
+            <h2 style="font-size: 2.2rem; font-weight: 900; text-transform: uppercase; margin-bottom: 14px;">
+              READY TO JOIN THE BUILDERS?
+            </h2>
+            <p style="font-size: 1.15rem; max-width: 600px; margin: 0 auto 28px; font-weight: 600;">
+              Check out our upcoming gatherings or connect directly with our 39 core crew members.
+            </p>
+            <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
+              <a href="#events" class="btn-brutal btn-yellow btn-lg">Browse Events 🚀</a>
+              <a href="#team" class="btn-brutal btn-white btn-lg">Meet The Team 👥</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: EVENTS & IDEATHONS ==================== -->
+    <section id="events" class="scroll-page page-scroll-section" data-section="events">
+      <div class="container">
+        <div class="page-chapter-bar">
+          <span>SECTION 03 // GATHERINGS &amp; SPRINTS</span>
+          <span class="chapter-pill">EVENTS &amp; IDEATHONS</span>
+        </div>
+
+        <div class="section-head">
+          <span class="section-tag">Gatherings &amp; Sprints</span>
+          <h2 class="section-title">MOMENTS THAT <span class="highlight-red">SPARKED</span> A MOVEMENT</h2>
+          <p class="section-desc">From raw founder masterclasses to national 24hr ideathons, take a look back at the milestone gatherings we've hosted.</p>
+        </div>
+      </div>
+
+      <!-- UPCOMING EVENT TEASER -->
+      <div id="upcoming" style="padding: 20px 0 50px;">
+        <div class="container">
+          <div class="mystery-card">
+            <div>
+              <div style="display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap;">
+                <span class="badge-brutal badge-red">🚨 Coming Soon</span>
+                <span class="badge-brutal badge-black">🔒 Mystery Experience</span>
+                <span class="badge-brutal badge-white">📅 To Be Revealed</span>
+                <span class="badge-brutal badge-blue">📍 Location Classified</span>
+              </div>
+
+              <h2 style="font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 900; text-transform: uppercase; margin-bottom: 12px; line-height: 1.15;">
+                SOMETHING BIG IS <span class="highlight-white" style="background: var(--color-white); padding: 2px 8px; border: var(--border-thin);">BREWING.</span>
+              </h2>
+
+              <p style="font-size: 1.1rem; line-height: 1.6; margin-bottom: 20px; color: #111;">
+                Our next event is currently under wraps. Whether it's an invite-only founder fireside, an intense hackathon, or an unannounced campus challenge — details will drop without warning. Join our community to be the first to know.
+              </p>
+
+              <div class="mystery-perks">
+                <div class="mystery-perk-item">
+                  <span style="font-size: 1.3rem;">❓</span>
+                  <span>Mystery Speaker &amp; Disruptive Topic</span>
+                </div>
+                <div class="mystery-perk-item">
+                  <span style="font-size: 1.3rem;">⚡</span>
+                  <span>High-Impact Hands-On Experience</span>
+                </div>
+                <div class="mystery-perk-item">
+                  <span style="font-size: 1.3rem;">🎟️</span>
+                  <span>Limited Priority Invites for Campus Innovators</span>
+                </div>
+              </div>
+
+              <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+                <a href="https://www.instagram.com/nexcell_mirai?igsh=MTM4enN2YnlpZTUzOA==" target="_blank" rel="noopener noreferrer" class="btn-brutal btn-black">
+                  Follow on Instagram for Drops ➔
+                </a>
+                <a href="#flagship" class="btn-brutal btn-white">
+                  View Past Flagship ↓
+                </a>
+              </div>
+            </div>
+
+            <div class="mystery-visual-box">
+              <div class="mystery-radar">
+                <img src="images/logo.png" alt="NexCell Emblem" width="48" height="48">
+              </div>
+              <div style="font-family: var(--font-mono); font-weight: 700; font-size: 1.1rem; text-transform: uppercase; color: var(--color-yellow);">
+                CLASSIFIED DROP · LOADING
+              </div>
+              <p style="font-size: 0.85rem; color: #aaa;">Radar tracking next milestone event at MSOT Bengaluru</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPEAKER SERIES: ZERO TO ONE EP 01 -->
+      <div id="speaker" style="padding: 40px 0;">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag">Founder Masterclass</span>
+            <h2 class="section-title">ZERO TO ONE <span class="highlight-yellow">EPISODE 01</span></h2>
+            <p class="section-desc">Actionable playbooks directly from industry operators who took companies from raw idea to market leadership.</p>
+          </div>
+
+          <div class="speaker-box">
+            <div class="speaker-poster-frame">
+              <img src="https://i.ibb.co/3YFczNST/Zero-to-One-Episode-1.png" alt="Zero to One Event Poster featuring Ankur Jain" loading="lazy">
+            </div>
+
+            <div class="speaker-info-frame">
+              <div style="display: flex; gap: 10px; margin-bottom: 12px; flex-wrap: wrap;">
+                <span class="badge-brutal badge-blue">Speaker Series · Ep 01</span>
+                <span class="badge-brutal badge-black">✓ Completed</span>
+                <span class="badge-brutal badge-yellow">📅 05th May · 4:00 PM</span>
+              </div>
+
+              <h3 style="font-size: 2.2rem; font-weight: 900; line-height: 1.2; text-transform: uppercase; margin-bottom: 12px;">
+                CRACKING THE ENTREPRENEURSHIP CODE
+              </h3>
+              <p style="font-family: var(--font-mono); font-size: 0.95rem; font-weight: 700; margin-bottom: 16px;">
+                📍 Mirai Collab Area, Rathinam Bangalore Campus
+              </p>
+
+              <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 20px; color: #333;">
+                In our debut Zero to One session, <strong>Ankur Jain</strong> shared actionable playbooks from building <em>Sunstone</em> and <em>HostelFund</em>, discussing zero-to-one problem solving, scaling ventures, and ecosystem insights with student founders.
+              </p>
+
+              <div class="speaker-profile-row">
+                <div class="speaker-avatar">
+                  <img src="https://i.ibb.co/Hf8VDXFg/Zero-to-One-Episode-1-1.png" alt="Ankur Jain Profile" loading="lazy">
+                </div>
+                <div>
+                  <h4 style="font-size: 1.2rem; font-weight: 800; text-transform: uppercase;">Ankur Jain</h4>
+                  <p style="font-family: var(--font-mono); font-size: 0.85rem; color: #444; font-weight: 700;">
+                    Founder @ Sunstone &amp; HOSTELFUND
+                  </p>
+                  <div class="speaker-badges-list">
+                    <span class="badge-brutal" style="font-size: 0.7rem; padding: 2px 6px;">Ex-Amazon Regional Head</span>
+                    <span class="badge-brutal" style="font-size: 0.7rem; padding: 2px 6px;">Ex-Airtel Business Head</span>
+                    <span class="badge-brutal" style="font-size: 0.7rem; padding: 2px 6px;">IMT Ghaziabad</span>
+                  </div>
+                </div>
+              </div>
+
+              <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 14px;">
+                <span class="badge-brutal badge-red">🔥 100+ Attendees</span>
+                <span class="badge-brutal badge-yellow">💡 Interactive Founder AMA</span>
+                <span class="badge-brutal badge-blue">🚀 Zero-to-One Playbooks</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FLAGSHIP EVENT: MIRAI 0→1 -->
+      <div id="flagship" style="padding: 40px 0;">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag">Flagship Ideathon</span>
+            <h2 class="section-title">OUR FLAGSHIP — <span class="highlight-red">MIRAI 0→1</span></h2>
+            <p class="section-desc">
+              Our flagship ideathon brought together 150+ student innovators across India to solve real-world problems through design thinking, AI prototyping, and founder-style pitching. 15 finalist teams competed live in a Shark Tank-style pitching arena.
+            </p>
+          </div>
+
+          <div class="stats-grid" style="margin-bottom: 48px;">
+            <div class="stat-item">
+              <div class="stat-number">150+</div>
+              <div class="stat-label">Registrations Across India</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">15</div>
+              <div class="stat-label">Shark Tank Finalists</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">8</div>
+              <div class="stat-label">Problem Domains</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">₹50K+</div>
+              <div class="stat-label">Cash &amp; Incubation Pool</div>
+            </div>
+          </div>
+
+          <!-- WINNERS PODIUM -->
+          <div id="winners" class="winners-section">
+            <div style="text-align: center; margin-bottom: 36px;">
+              <span class="badge-brutal badge-yellow" style="font-size: 1rem; padding: 6px 16px;">
+                🏆 THE MIRAI 0→1 WINNERS PODIUM
+              </span>
+            </div>
+
+            <div class="winners-podium">
+              <!-- 2nd Place: Team Navras -->
+              <div class="winner-card second-place">
+                <div class="winner-header">
+                  <span>🥈 2nd Place · Runner-up</span>
+                  <span>Silver Trophy</span>
+                </div>
+                <div class="winner-img-box">
+                  <img src="images/winners/navras.jpg" alt="Team Navras - 2nd Place Winners" loading="lazy">
+                </div>
+                <div class="winner-body">
+                  <div class="winner-team-name">Team Navras</div>
+                  <div class="winner-prize">Runner-up Award &amp; Incubation Mentorship</div>
+                  <p style="font-size: 0.95rem; color: #444; line-height: 1.5;">
+                    Recognized for their innovative solution addressing cultural media preservation and user engagement using modern machine learning frameworks.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 1st Place: Team Sip&Go -->
+              <div class="winner-card first-place">
+                <div class="winner-header">
+                  <span>🥇 1st Place · Grand Winner</span>
+                  <span>🏆 Champion</span>
+                </div>
+                <div class="winner-img-box" style="height: 270px;">
+                  <img src="images/winners/sip_and_go.jpg" alt="Team Sip&Go - 1st Place Winners" loading="lazy">
+                </div>
+                <div class="winner-body">
+                  <div class="winner-team-name">Team Sip&amp;Go</div>
+                  <div class="winner-prize">Grand Trophy · Cash Prize · Angel Fast-track</div>
+                  <p style="font-size: 0.95rem; color: #222; line-height: 1.5;">
+                    Pitched a seamless smart vending and automated beverage dispensing ecosystem that blew the shark panel away with a live functional MVP demo!
+                  </p>
+                </div>
+              </div>
+
+              <!-- 3rd Place: Team Zero Margin -->
+              <div class="winner-card third-place">
+                <div class="winner-header">
+                  <span>🥉 3rd Place · Second Runner-up</span>
+                  <span>Bronze Trophy</span>
+                </div>
+                <div class="winner-img-box">
+                  <img src="images/winners/zero_margin.jpg" alt="Team Zero Margin - 3rd Place Winners" loading="lazy">
+                </div>
+                <div class="winner-body">
+                  <div class="winner-team-name">Team Zero Margin</div>
+                  <div class="winner-prize">Second Runner-up &amp; Founder Microgrant</div>
+                  <p style="font-size: 0.95rem; color: #444; line-height: 1.5;">
+                    Engineered an inventory optimization platform for campus-adjacent micro-retailers to eliminate deadstock and optimize purchasing power.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EVENT LOOKBACK GALLERY -->
+      <div id="gallery" style="padding: 50px 0 80px;">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag">Visual Archives</span>
+            <h2 class="section-title">EVENT <span class="highlight-blue">LOOKBACK</span></h2>
+            <p class="section-desc">Click any snapshot from our ideathons, workshops, and founder pitches to expand in high-definition.</p>
+          </div>
+
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img src="images/lookback/event_photo2.jpg" alt="NexCell Event Networking Session" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/crousal_image2.jpg" alt="Students pitching at NexCell event" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/crousal_image5.jpg" alt="NexCell Ideathon Workshop" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/event_photo3.jpg" alt="Mentorship session during Mirai 0-1" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/event_photo4.jpg" alt="NexCell Club Meeting" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/IMG_0581.jpg" alt="Mirai 0 to 1 Event Photo" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/IMG_0587.jpg" alt="Mirai 0 to 1 Event Photo" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/crousal_image3.jpg" alt="Design thinking session" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/event_photo5.jpg" alt="Team collaboration" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/crousal_image4.jpg" alt="Presentation at NexCell" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/crousal_image.jpg" alt="Award ceremony" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/crousal_image_alt.jpg" alt="Founder talk" loading="lazy">
+            </div>
+            <div class="gallery-item">
+              <img src="images/lookback/IMG_0604.jpg" alt="Mirai 0 to 1 Event Photo" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: THE TEAM (39 BUILDERS) ==================== -->
+    <section id="team" class="scroll-page page-scroll-section" data-section="team">
+      <div class="container">
+        <div class="page-chapter-bar">
+          <span>SECTION 04 // THE CREW (39 BUILDERS)</span>
+          <span class="chapter-pill">TEAM &amp; LEADERSHIP</span>
+        </div>
+
+        <div class="section-head">
+          <span class="section-tag">The Crew</span>
+          <h2 class="section-title">MEET THE <span class="highlight-yellow">BUILDERS</span> BEHIND NEXCELL</h2>
+          <p class="section-desc">
+            A multidisciplinary core team of 39 developers, designers, product minds, and storytellers running the show — and shipping the next big thing on campus. Click any card to flip!
+          </p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="team-controls">
+          <div class="team-filters">
+            <button class="filter-btn active" data-filter="all">All Builders (39)</button>
+            <button class="filter-btn" data-filter="leadership">Leadership</button>
+            <button class="filter-btn" data-filter="tech">Technical / Devs</button>
+            <button class="filter-btn" data-filter="creative">Design &amp; Creative</button>
+            <button class="filter-btn" data-filter="growth">Operations &amp; Growth</button>
+          </div>
+
+          <div class="team-search-box">
+            <span style="margin-right: 8px;">🔍</span>
+            <input type="text" id="teamSearch" placeholder="Search builder by name or role...">
+          </div>
+        </div>
+
+        <!-- 39 Member Cards Grid -->
+        <div class="team-grid">
+
+        <div class="team-card leadership" data-category="leadership">
+          <span class="team-card-badge badge-red">Club President</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/kY4m8FZ/saifu.jpg" alt="Saifuddin Malek - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Saifuddin Malek</div>
+              <div class="team-role">Club President</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/saifuddin-malek/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/SaifuddinM23" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card leadership" data-category="leadership">
+          <span class="team-card-badge badge-red">Club Vice President</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/d4Rf39S8/rudra.jpg" alt="Rudranil Acharjee - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Rudranil Acharjee</div>
+              <div class="team-role">Club Vice President</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/rudranil-acharjee-30472b376/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/Rudranil6969" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card leadership" data-category="leadership">
+          <span class="team-card-badge badge-red">Treasurer</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/HfhgNpbN/Lokesh.jpg" alt="Lokesh Kumar Sahu - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Lokesh Kumar Sahu</div>
+              <div class="team-role">Treasurer</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/lokesh-kumar-sahu-2804cg/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/lokeshsahu2804-korba" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/hxg3tgTz/Professional-Image.png" alt="Nakul S Bisgond - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Nakul S Bisgond</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/nakul-s-bisgond/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/nakul-git139/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/4ZDhS282/Whats-App-Image-2026-10-18-at-22-49-19.jpg" alt="Aryan - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Aryan</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/aryan-kadam-283571381" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/AryanKadam0007" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/Hpx1xjSB/Whats-App-Image-2026-07-13-at-13-11-20.jpg" alt="Sharafat - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Sharafat</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/sharafat-gulzar-075549372?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/bhatf8910-crypto" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card creative" data-category="creative">
+          <span class="team-card-badge badge-blue">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/hxMpNWJ4/Whats-App-Image-2026-07-13-at-13-14-16.jpg" alt="Ayesha - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Ayesha</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/ayesha-siddiqua-3b695a378/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/ayeshaseddiqua7786-lab" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card creative" data-category="creative">
+          <span class="team-card-badge badge-blue">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/nyFjZpy/Whats-App-Image-2026-07-13-at-13-13-58.jpg" alt="Harshini - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Harshini</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/harshini-havanur-69b6583b9/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/harshiniiiiiii" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/608SGYxG/Whats-App-Image-2026-10-18-at-23-04-27.jpg" alt="Pravin - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Pravin</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/ghodakepravin154-gmail-com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/Pravinghodake153" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/k2zWtxvy/IMG-20260825-124627.jpg" alt="Tejaswi - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Tejaswi</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/tejaswi-verma-393736381/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/tejaswiverma121-byte" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/JFK1MfZP/Whats-App-Image-2026-07-13-at-15-44-30.jpg" alt="Sarthak Thakur - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Sarthak Thakur</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/thakursarthak/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/sarthakt7111-cell" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/pBcxcj23/66-C653-B0-A2-B0-453-D-B12-E-F8793-B1-B65-BE.jpg" alt="Smit - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Smit</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/smit-khadatkar-a77538308/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/smitkhadatkar123-rgb" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/TqHsBphX/Whats-App-Image-2026-07-13-at-15-38-57.jpg" alt="Vinay - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Vinay</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/vinay-raj-285305389/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/uservinay777-space" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/WvyNGdXG/Whats-App-Image-2026-10-20-at-00-28-54.jpg" alt="Ayush - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Ayush</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/ayush-kumar-mishra-088679381/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/AyushKumarMishra123" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/HTpwHNgw/Whats-App-Image-2026-10-18-at-19-47-43.jpg" alt="Devananda - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Devananda</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/devananda-s-681b22421?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/sarah-26-bit" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/DDQL8qPN/Whats-App-Image-2026-10-18-at-23-08-48.jpg" alt="Anuj - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Anuj</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/anuj-chavan-99a28b412" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/anujschavan007-spec" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card creative" data-category="creative">
+          <span class="team-card-badge badge-blue">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/3yG42bgB/file-00000000e09481fab74153c75d366d06.png" alt="Shiwali - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Shiwali</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/shiwali-gupta-351980364?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/ShiwaliGupta11" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/ynHs5n0S/Whats-App-Image-2026-10-18-at-23-38-48.jpg" alt="Ayush Dungarwal - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Ayush Dungarwal</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/ayush-dungarwal-93646b360/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/ayushbuilds-code" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/6RkXxFNv/Picsart-26-10-19-12-57-28-565.jpg" alt="Mukesh - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Mukesh</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/mukesh-kumar-06485222a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/itsrockmukesh" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/r2Dmz59C/Whats-App-Image-2026-10-18-at-21-39-13.jpg" alt="Sai Siddharth - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Sai Siddharth</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/sai-siddarth-463a51400?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/SaiSiddarth01" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/Kz6F2H4S/Screenshot-2026-10-19-at-1-01-23-PM.png" alt="Pabitra - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Pabitra</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/pabitra-deb-5a7888404" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/Pabitra260609" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/RkDsLRJF/Whats-App-Image-2026-10-19-at-14-37-03.jpg" alt="N.S. Samir Ahamed - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">N.S. Samir Ahamed</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/n-s-samir-ahamed-a278433b2?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/samirahamed-27" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/0j7wn40H/Whats-App-Image-2026-10-19-at-14-09-10.jpg" alt="Siddhant - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Siddhant</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/siddhant-gautam-dubey-22a16433b" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/sidd-289" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/LD9SjjX6/Whats-App-Image-2026-10-19-at-17-36-32.jpg" alt="Aditya - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Aditya</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/aditya-chaudhary-a80580427" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/AdityaChaudhary5412" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/kdgHqr8/Whats-App-Image-2026-10-19-at-21-43-42.jpg" alt="Srushti - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Srushti</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/srushti-patil-4b8588435?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/srushtipatil0193" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/LdPbf9g7/Whats-App-Image-2026-10-20-at-01-32-06.jpg" alt="Pritesh - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Pritesh</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/pritesh-singh-a851b9408?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/priteshsingh664-beep" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/997Wjyzg/Whats-App-Image-2026-10-19-at-19-15-06.jpg" alt="Harshvardhan - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Harshvardhan</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/harshvardhan-gogoi-725b59406?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/harshvgogoi" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card creative" data-category="creative">
+          <span class="team-card-badge badge-blue">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/k2whQ4zV/Whats-App-Image-2026-10-21-at-16-57-38.jpg" alt="Tanusha - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Tanusha</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/gopanitanusha/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/gopanitanusha" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card creative" data-category="creative">
+          <span class="team-card-badge badge-blue">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/WNgL6xZD/Whats-App-Image-2026-10-21-at-16-33-04.jpg" alt="Rimjhim - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Rimjhim</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/rimjhim-pandey-2030a1445/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/rimjhimp848-web" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/MkHn14QZ/Whats-App-Image-2025-12-12-at-19-24-40.jpg" alt="Sapnil Biswas - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Sapnil Biswas</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/sapnil-biswas-992841403/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/sapnilbiswas" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card creative" data-category="creative">
+          <span class="team-card-badge badge-blue">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/F4fYDwCb/charu1234.jpg" alt="Jhalak Yadav - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Jhalak Yadav</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/jhalak-yadav-0b17b32b5/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/jhalak101205-cpu" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card creative" data-category="creative">
+          <span class="team-card-badge badge-blue">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/Fkb3Rc8j/Akshara.jpg" alt="Akshara P - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Akshara P</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/akshara-p-441674381/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/vasakb" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card creative" data-category="creative">
+          <span class="team-card-badge badge-blue">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/B2bYDnJd/Anushka-Dewangan.jpg" alt="Anushka Dewangan - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Anushka Dewangan</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/anushka-dewangan/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/anushkadewangan08102006" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/sdmcQX7J/Pianak-Shah.jpg" alt="Pinank Shah - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Pinank Shah</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/pinank-shah-633a1b37a/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/pinankshah8-Aa" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/BH9HJvgc/Prateek.jpg" alt="Prateek Deep Das - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Prateek Deep Das</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/prateek-deep-das/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/prateek1970" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/bjCKnHbV/sayak.jpg" alt="Sayak Ghosh - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Sayak Ghosh</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/sayak-ghosh-cs-ai-cyber/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/CodeBySayak" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/0jzQQCD7/harsh.jpg" alt="Harsh Kholi - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Harsh Kholi</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/koliharsh/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/harshkoli1255" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card tech" data-category="tech">
+          <span class="team-card-badge badge-yellow">Member</span>
+          <div class="team-photo-wrap">
+            <img src="images/Keerthiprofile.jpg" alt="Keerthi Kumar - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Keerthi Kumar</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/keerthi-kumar-r/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/KeerthiKumarR" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card growth" data-category="growth">
+          <span class="team-card-badge badge-black">Member</span>
+          <div class="team-photo-wrap">
+            <img src="https://i.ibb.co/Kxqx1GtX/Krishna.jpg" alt="Krishna Negi - NexCell" loading="lazy" width="280" height="320" onerror="this.src='images/logo.png'">
+          </div>
+          <div class="team-info">
+            <div>
+              <div class="team-name">Krishna Negi</div>
+              <div class="team-role">Member</div>
+            </div>
+            <div class="team-social-links">
+              <a href="https://www.linkedin.com/in/krishnanegi13/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">in</a><a href="https://github.com/WKr1shna" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">gh</a>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+
+      <!-- Join Banner -->
+      <div style="padding: 60px 0 80px;">
+        <div class="container">
+          <div class="brutal-box" style="background: var(--color-red); padding: 48px; text-align: center;">
+            <span class="badge-brutal badge-black" style="margin-bottom: 14px;">RECRUITMENT</span>
+            <h2 style="font-size: 2.2rem; font-weight: 900; text-transform: uppercase; margin-bottom: 12px;">
+              WANT TO BUILD WITH THIS SQUAD?
+            </h2>
+            <p style="font-size: 1.15rem; max-width: 620px; margin: 0 auto 24px; font-weight: 600;">
+              We open membership tracks for freshers and sophomores every semester. If you love shipping fast and solving real problems, talk to us.
+            </p>
+            <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
+              <a href="#contact" class="btn-brutal btn-yellow btn-lg">Apply to Join NexCell ➔</a>
+              <a href="#reviews" class="btn-brutal btn-white btn-lg">Hear Student Stories ★</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 5: STUDENT REVIEWS & FAQ ==================== -->
+    <section id="reviews" class="scroll-page page-scroll-section" data-section="reviews">
+      <div class="container">
+        <div class="page-chapter-bar">
+          <span>SECTION 05 // COMMUNITY &amp; VOICES</span>
+          <span class="chapter-pill">STUDENT REVIEWS</span>
+        </div>
+
+        <div class="section-head">
+          <span class="section-tag">Voices</span>
+          <h2 class="section-title">WHAT STUDENTS <span class="highlight-yellow">SAY</span> ABOUT US</h2>
+          <p class="section-desc">Honest takes from participants, mentors and members. Drop yours below — we read every single one.</p>
+        </div>
+
+        <!-- Reviews List & Submission Form Layout -->
+        <div class="reviews-layout" style="margin-bottom: 60px;">
+          <!-- Left Column: Testimonial Cards -->
+          <div class="reviews-list">
+            <!-- Review 1 -->
+            <div class="review-card" style="border-left: 6px solid var(--color-red);">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">
+                "The Mirai 0→1 Ideathon was a game-changer for me. From the intense brainstorming to the final pitch in front of industry experts, the experience was surreal. NexCell really knows how to push students to think like founders!"
+              </p>
+              <div class="review-author-box">
+                <div>
+                  <div class="review-author-name">Bhawika Saraf</div>
+                  <div class="review-author-role">2nd Year CSE, Mirai 0–1 Runner-up</div>
+                </div>
+                <span class="badge-brutal badge-red">Ideathon Finalist</span>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-card" style="border-left: 6px solid var(--color-blue);">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">
+                "Being a part of NexCell has been the highlight of my college life. The community is so supportive, and the focus on design-driven innovation has helped me look at problems from a completely different perspective."
+              </p>
+              <div class="review-author-box">
+                <div>
+                  <div class="review-author-name">Jhalak Yadav</div>
+                  <div class="review-author-role">1st Year AI/ML Student</div>
+                </div>
+                <span class="badge-brutal badge-blue">Core Team</span>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="review-card" style="border-left: 6px solid var(--color-yellow);">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">
+                "Winning the Mirai 0-1 Ideathon was an incredible journey for Team Sip&amp;Go. NexCell provided us with the perfect platform to transform our raw idea into a working prototype. The mentorship and the sheer energy of the event were unmatched!"
+              </p>
+              <div class="review-author-box">
+                <div>
+                  <div class="review-author-name">Prarthana Dutta S</div>
+                  <div class="review-author-role">Mirai 0–1 Grand Winner · Team Sip&amp;Go</div>
+                </div>
+                <span class="badge-brutal badge-yellow">Champion</span>
+              </div>
+            </div>
+
+            <!-- Live Preview of User Review -->
+            <div style="margin-top: 20px;">
+              <span class="preview-badge">LIVE INTERACTIVE CARD PREVIEW</span>
+              <div class="review-card" style="background: #fff; border: 3px dashed #111; margin-top: 10px;">
+                <div id="previewStars" class="review-stars">★★★★★</div>
+                <p id="previewText" class="review-quote">"Start typing in the form to see your review card appear here in real-time..."</p>
+                <div class="review-author-box">
+                  <div>
+                    <div id="previewAuthor" class="review-author-name">Your Name Here</div>
+                    <div id="previewRole" class="review-author-role">Student / Innovator</div>
+                  </div>
+                  <span class="badge-brutal badge-black">You</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Form Card -->
+          <div id="submit" class="review-form-card">
+            <h3>SHARE YOUR EXPERIENCE</h3>
+            <p style="font-size: 0.95rem; font-weight: 600; margin-bottom: 20px; color: #222;">
+              Help us build a better club. Reviews are forwarded directly to our core leadership team.
+            </p>
+
+            <form id="reviewForm" action="https://formspree.io/f/xkoyjypj" method="POST">
+              <input type="hidden" id="reviewRating" name="rating" value="5">
+
+              <div class="form-group">
+                <label for="reviewName" class="form-label">Full Name *</label>
+                <input type="text" id="reviewName" name="name" class="form-input" placeholder="e.g. Alex Morgan" required>
+              </div>
+
+              <div class="form-group">
+                <label for="reviewRole" class="form-label">College / Branch / Year *</label>
+                <input type="text" id="reviewRole" name="role" class="form-input" placeholder="e.g. 2nd Year CSE, Mirai" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Rating</label>
+                <div class="star-rating-select">
+                  <button type="button" class="star-btn selected" data-value="1">★</button>
+                  <button type="button" class="star-btn selected" data-value="2">★</button>
+                  <button type="button" class="star-btn selected" data-value="3">★</button>
+                  <button type="button" class="star-btn selected" data-value="4">★</button>
+                  <button type="button" class="star-btn selected" data-value="5">★</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="reviewText" class="form-label">Your Experience / Review *</label>
+                <textarea id="reviewText" name="message" class="form-textarea" placeholder="Tell us what you built, learned, or loved at NexCell..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-brutal btn-black" style="width: 100%; font-size: 1.05rem;">
+                Submit My Review ➔
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ ACCORDION -->
+      <div class="faq-section">
+        <div class="container">
+          <div class="section-head" style="text-align: center;">
+            <span class="section-tag">Common Inquiries</span>
+            <h2 class="section-title">FREQUENTLY <span class="highlight-red">ASKED</span> QUESTIONS</h2>
+            <p class="section-desc" style="margin: 0 auto;">Everything you need to know about participating in NexCell programs and joining our squad.</p>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item is-open">
+              <button class="faq-question">
+                <span>Who can join NexCell Club?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Any student enrolled at Rathinam Institute of Technology or Mirai School of Technology can apply during our semester recruitment drives. We welcome developers, UI/UX designers, marketing strategists, and aspiring founders from all disciplines!
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Do I need prior coding experience?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Not at all! Building a startup requires design thinking, business modeling, market research, copywriting, and public speaking just as much as technical execution. Teams are formed with complementary skillsets so everyone contributes.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>What is the Mirai 0→1 Ideathon?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Mirai 0→1 is our annual national flagship ideathon. Over 150+ student innovators tackle real-world problem statements, build working prototypes with AI tooling in 24-48 hours, and defend their business models before a Shark Tank-style panel of venture founders and angel investors.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Can students from other colleges participate?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                Yes! While our weekly core club meetings are on the Bangalore campus, our flagship ideathons, national hackathons, and virtual founder masterclasses are open to students across India.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>How can I pitch my startup idea for mentorship?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                You can reach out directly via our contact section below or email us at nexcell_rathinam@msot.org. We schedule monthly internal pitch reviews where students receive brutal, constructive feedback on their product and business models.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 6: CONTACT & CAMPUS LOCATION ==================== -->
+    <section id="contact" class="scroll-page page-scroll-section" data-section="contact" style="padding-bottom: 80px;">
+      <div class="container">
+        <div class="page-chapter-bar">
+          <span>SECTION 06 // CAMPUS DESK · BENGALURU</span>
+          <span class="chapter-pill">CONTACT &amp; LOCATION</span>
+        </div>
+
+        <div class="section-head">
+          <span class="section-tag">Campus Presence</span>
+          <h2 class="section-title">CONNECT WITH <span class="highlight-yellow">NEXCELL</span></h2>
+          <p class="section-desc">
+            Whether you want to sponsor our next ideathon, mentor student founders, partner as an ecosystem enabler, or drop by our innovation lab — we'd love to talk.
+          </p>
+        </div>
+
+        <!-- Contact & Inquiry Form Grid -->
+        <div class="contact-layout">
+          <!-- Left: Contact Details -->
+          <div class="contact-info-card">
+            <span class="badge-brutal badge-red" style="margin-bottom: 20px;">DIRECT REACH</span>
+            <h3 style="font-size: 1.8rem; font-weight: 900; text-transform: uppercase; margin-bottom: 24px;">
+              Open For Strategic Collaborations
+            </h3>
+
+            <div class="contact-channel">
+              <div class="channel-icon-box bg-yellow">📍</div>
+              <div>
+                <h4 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Campus Location</h4>
+                <p style="font-size: 0.95rem; color: #333; line-height: 1.5; margin-top: 4px;">
+                  Survey No. 137, Doddakammanahalli Main Rd, Ramanshree Nagar, Bengaluru, Karnataka 560076, India.
+                </p>
+                <a href="https://google.com/maps/place/Rathinam+Institutions/@12.8580278,77.6023582,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae6b20ff8b9163:0x408dadb3874c45cc!8m2!3d12.8580278!4d77.6049331!16s%2Fg%2F11vhk5q5lm" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 6px; font-weight: 700; text-decoration: underline;">
+                  Open in Google Maps ➔
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-channel">
+              <div class="channel-icon-box bg-blue">✉️</div>
+              <div>
+                <h4 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Official Email</h4>
+                <p style="font-size: 0.95rem; color: #333; margin-top: 4px;">
+                  For sponsorship, partnerships &amp; student inquiries:
+                </p>
+                <a href="mailto:nexcell_rathinam@msot.org" style="font-family: var(--font-mono); font-weight: 700; font-size: 1rem; color: var(--color-black); text-decoration: underline;">
+                  nexcell_rathinam@msot.org
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-channel">
+              <div class="channel-icon-box bg-red">🤝</div>
+              <div>
+                <h4 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Community Channels</h4>
+                <div style="display: flex; gap: 10px; margin-top: 8px;">
+                  <a href="https://www.linkedin.com/company/nexcellclub/" target="_blank" rel="noopener noreferrer" class="btn-brutal btn-sm btn-yellow">
+                    LinkedIn Page
+                  </a>
+                  <a href="https://www.instagram.com/nexcell_mirai?igsh=MTM4enN2YnlpZTUzOA==" target="_blank" rel="noopener noreferrer" class="btn-brutal btn-sm btn-white">
+                    Instagram Drops
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Message Form -->
+          <div class="contact-form-card">
+            <span class="badge-brutal badge-yellow" style="margin-bottom: 14px;">MESSAGE DESK</span>
+            <h3 style="font-size: 1.8rem; font-weight: 900; text-transform: uppercase; margin-bottom: 20px;">
+              Send Us A Dispatch
+            </h3>
+
+            <form action="https://formspree.io/f/xkoyjypj" method="POST">
+              <div class="form-group">
+                <label for="contactName" class="form-label" style="color: #000;">Your Name / Team *</label>
+                <input type="text" id="contactName" name="name" class="form-input" placeholder="e.g. Maya Chen" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail" class="form-label" style="color: #000;">Email Address *</label>
+                <input type="email" id="contactEmail" name="email" class="form-input" placeholder="e.g. maya@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject" class="form-label" style="color: #000;">Inquiry Type</label>
+                <select id="contactSubject" name="subject" class="form-select">
+                  <option value="Sponsorship & Partnership">Event Sponsorship &amp; Partner</option>
+                  <option value="Mentor / Speaker Application">Become a Founder Mentor / Speaker</option>
+                  <option value="Student Membership">Student Membership Question</option>
+                  <option value="Idea Pitch">Pitch an Idea to NexCell</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage" class="form-label" style="color: #000;">Your Message *</label>
+                <textarea id="contactMessage" name="message" class="form-textarea" placeholder="How can we build together?" required></textarea>
+              </div>
+
+              <button type="submit" class="btn-brutal btn-yellow" style="width: 100%; font-size: 1.05rem;">
+                Send Transmission ➔
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Google Map Section -->
+        <div class="map-container">
+          <div class="map-header-bar">
+            <span>CAMPUS RADAR · RATHINAM BENGALURU</span>
+            <span>12.8580° N, 77.6049° E</span>
+          </div>
+          <iframe 
+            class="map-frame"
+            title="NexCell Campus Location Map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.967675713214!2d77.6023582!3d12.8580278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae6b20ff8b9163%3A0x408dadb3874c45cc!2sRathinam%20Institutions!5e0!3m2!1sen!2sin!4v1714390000000!5m2!1sen!2sin" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close photo preview">✕</button>
+      <img id="lightboxImg" class="lightbox-img" src="" alt="Expanded View">
+    </div>
+  </div>
 
   <!-- ==================== FOOTER ==================== -->
   <footer class="site-footer">
@@ -278,23 +1775,23 @@
         <div class="footer-col">
           <h4>Pages</h4>
           <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="events.html">Events &amp; Ideathons</a></li>
-            <li><a href="team.html">Core Crew</a></li>
-            <li><a href="reviews.html">Testimonials</a></li>
-            <li><a href="contact.html">Campus Location</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#events">Events &amp; Ideathons</a></li>
+            <li><a href="#team">Core Crew</a></li>
+            <li><a href="#reviews">Testimonials</a></li>
+            <li><a href="#contact">Campus Location</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Highlights</h4>
           <ul class="footer-links">
-            <li><a href="events.html#flagship">Mirai 0→1 Ideathon</a></li>
-            <li><a href="events.html#speaker">Founder Speaker Series</a></li>
-            <li><a href="events.html#winners">Podium Winners</a></li>
-            <li><a href="events.html#gallery">Lookback Gallery</a></li>
-            <li><a href="reviews.html#submit">Submit Experience</a></li>
+            <li><a href="#flagship">Mirai 0→1 Ideathon</a></li>
+            <li><a href="#speaker">Founder Speaker Series</a></li>
+            <li><a href="#winners">Podium Winners</a></li>
+            <li><a href="#gallery">Lookback Gallery</a></li>
+            <li><a href="#submit">Submit Experience</a></li>
           </ul>
         </div>
 

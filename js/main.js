@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initTeamFilters();
   initCrimeSceneTapeScroll();
   initTiltedCards();
+  initNavigationHighlight();
 });
 
 /* --------------------------------------------------------------------------
@@ -749,5 +750,121 @@ function initTiltedCards() {
     });
     observer.observe(card);
   });
+}
+
+/* --------------------------------------------------------------------------
+   NAVIGATION SCROLL-SPY & CURRENT PAGE HIGHLIGHTING
+   -------------------------------------------------------------------------- */
+function initNavigationHighlight() {
+  const siteHeader = document.getElementById('siteHeader') || document.querySelector('.site-header');
+  const navLinks = document.querySelectorAll('.site-header .nav-link');
+  const sections = Array.from(document.querySelectorAll('.scroll-page[data-section]'));
+
+  if (!navLinks.length) return;
+
+  // Standalone multi-page fallback: match current filename
+  if (!sections.length) {
+    const currentFile = window.location.pathname.split('/').pop() || 'index.html';
+    navLinks.forEach(link => {
+      const hrefFile = (link.getAttribute('href') || '').split('#')[0];
+      const isMatch = hrefFile === currentFile;
+      link.classList.toggle('active', isMatch);
+      if (isMatch) {
+        link.setAttribute('aria-current', 'page');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+    return;
+  }
+
+  let currentActiveId = '';
+  let ticking = false;
+
+  function setActiveNav(sectionId) {
+    if (!sectionId || sectionId === currentActiveId) return;
+    currentActiveId = sectionId;
+
+    navLinks.forEach(link => {
+      const target = link.getAttribute('data-section') || (link.getAttribute('href') || '').replace(/^#/, '');
+      const isMatch = target === sectionId;
+      link.classList.toggle('active', isMatch);
+      if (isMatch) {
+        link.setAttribute('aria-current', 'page');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  function updateActiveSection() {
+    ticking = false;
+    const scrollY = window.pageYOffset || document.documentElement.scrollTop;
+    const docHeight = document.documentElement.scrollHeight;
+    const winHeight = window.innerHeight;
+
+    // If scrolled near the bottom of the document, highlight the final page section
+    if (winHeight + scrollY >= docHeight - 40) {
+      const lastSection = sections[sections.length - 1];
+      setActiveNav(lastSection.getAttribute('data-section'));
+      return;
+    }
+
+    const headerHeight = siteHeader ? siteHeader.offsetHeight : 80;
+    const triggerOffset = headerHeight + 140;
+
+    let activeId = sections[0].getAttribute('data-section');
+    for (const section of sections) {
+      const rect = section.getBoundingClientRect();
+      if (rect.top <= triggerOffset) {
+        activeId = section.getAttribute('data-section');
+      } else {
+        break;
+      }
+    }
+
+    setActiveNav(activeId);
+  }
+
+  // Smooth scrolling for internal #home and section links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', (e) => {
+      const hash = anchor.getAttribute('href');
+      if (!hash || hash === '#') return;
+
+      if (hash === '#home') {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        setActiveNav('home');
+        if (history.replaceState) history.replaceState(null, '', '#home');
+        return;
+      }
+
+      const targetEl = document.querySelector(hash);
+      if (targetEl) {
+        const sectionEl = targetEl.closest('.scroll-page[data-section]');
+        if (sectionEl) {
+          setActiveNav(sectionEl.getAttribute('data-section'));
+        }
+      }
+    });
+  });
+
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(updateActiveSection);
+      ticking = true;
+    }
+  }, { passive: true });
+
+  window.addEventListener('resize', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(updateActiveSection);
+      ticking = true;
+    }
+  }, { passive: true });
+
+  // Initial sync on load
+  updateActiveSection();
 }
 

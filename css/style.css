@@ -386,6 +386,7 @@ button {
   color: var(--color-black);
   border: var(--border-thin);
   box-shadow: var(--shadow-xs);
+  transform: translate(-1px, -1px);
 }
 
 .nav-actions {
@@ -2421,5 +2422,60 @@ button {
   .footer-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* ==========================================================================
+   UNIFIED SCROLLABLE PAGE SECTIONS & CHAPTER DIVIDERS
+   ========================================================================== */
+
+.scroll-page {
+  scroll-margin-top: 84px;
+}
+
+#home.scroll-page {
+  scroll-margin-top: 0;
+}
+
+.page-scroll-section {
+  border-top: var(--border-thick);
+  padding-top: 72px;
+  position: relative;
+}
+
+.page-scroll-section .hero-section {
+  padding-top: 12px;
+}
+
+#upcoming,
+#speaker,
+#flagship,
+#gallery,
+#submit {
+  scroll-margin-top: 88px;
+}
+
+.page-chapter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 20px;
+  margin-bottom: 32px;
+  background: var(--color-black);
+  color: var(--color-white);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-sm);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.page-chapter-bar .chapter-pill {
+  background: var(--color-yellow);
+  color: var(--color-black);
+  padding: 2px 10px;
+  border: 2px solid #111111;
 }
 
