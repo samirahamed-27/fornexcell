@@ -6,6 +6,14 @@
   <title>Events &amp; Ideathons — NexCell Club | Rathinam Institute of Technology</title>
   <meta name="description" content="Discover upcoming and landmark events from NexCell: Mirai 0-1 Ideathon, Zero-to-One Speaker series with founders, and hackathons.">
   <link rel="icon" type="image/png" href="images/logo.png">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('nexcell-theme');
+        document.documentElement.dataset.theme = (saved === 'dark' || saved === 'light') ? saved : 'light';
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -31,6 +39,13 @@
         </ul>
 
         <div class="nav-actions">
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle light/dark mode (T)">
+            <svg class="theme-toggle__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <defs><mask id="theme-moon-mask"><rect x="0" y="0" width="24" height="24" fill="white" /><circle class="theme-toggle__moon-cut" cx="27" cy="5" r="7.5" fill="black" /></mask></defs>
+              <circle class="theme-toggle__body" cx="12" cy="12" r="5" mask="url(#theme-moon-mask)" />
+              <g class="theme-toggle__rays"><line x1="12" y1="1.5" x2="12" y2="3.5" /><line x1="12" y1="20.5" x2="12" y2="22.5" /><line x1="1.5" y1="12" x2="3.5" y2="12" /><line x1="20.5" y1="12" x2="22.5" y2="12" /><line x1="4.58" y1="4.58" x2="6" y2="6" /><line x1="18" y1="18" x2="19.42" y2="19.42" /><line x1="4.58" y1="19.42" x2="6" y2="18" /><line x1="18" y1="6" x2="19.42" y2="4.58" /></g>
+            </svg>
+          </button>
           <a href="reviews.html" class="btn-brutal nav-cta-btn">Leave a Review ★</a>
           <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
             <span></span>

@@ -59,11 +59,11 @@ html {
 }
 
 body {
-  background-color: var(--bg-cream);
+  background-color: var(--surface-page);
   background-image: 
-    radial-gradient(#111111 1px, transparent 1px);
+    radial-gradient(var(--dot-pattern) 1px, transparent 1px);
   background-size: 24px 24px;
-  color: var(--color-black);
+  color: var(--ink-text);
   font-family: var(--font-display);
   font-weight: 500;
   line-height: 1.6;
@@ -133,12 +133,12 @@ button {
   box-shadow: var(--shadow-lg);
 }
 
-.bg-yellow { background-color: var(--color-yellow) !important; }
-.bg-red    { background-color: var(--color-red) !important; }
-.bg-blue   { background-color: var(--color-blue) !important; }
-.bg-cream  { background-color: var(--bg-cream) !important; }
-.bg-white  { background-color: var(--color-white) !important; }
-.bg-black  { background-color: var(--color-black) !important; color: var(--color-white) !important; }
+.bg-yellow { background-color: var(--color-yellow) !important; color: #111111 !important; }
+.bg-red    { background-color: var(--color-red) !important; color: #111111 !important; }
+.bg-blue   { background-color: var(--color-blue) !important; color: #111111 !important; }
+.bg-cream  { background-color: var(--surface-page) !important; color: var(--ink-text) !important; }
+.bg-white  { background-color: var(--surface-card) !important; color: var(--ink-text) !important; }
+.bg-black  { background-color: var(--color-black) !important; color: #ffffff !important; }
 
 /* Buttons */
 .btn-brutal {
@@ -153,8 +153,8 @@ button {
   text-transform: uppercase;
   letter-spacing: 0.5px;
   border: var(--border-thick);
-  background: var(--color-white);
-  color: var(--color-black);
+  background: var(--surface-card);
+  color: var(--ink-text);
   box-shadow: var(--shadow-sm);
   transition: all var(--transition-snappy);
   cursor: pointer;
@@ -174,7 +174,7 @@ button {
 
 .btn-yellow {
   background: var(--color-yellow);
-  color: var(--color-black);
+  color: #111111;
 }
 .btn-yellow:hover {
   background: #fff800;
@@ -182,7 +182,7 @@ button {
 
 .btn-red {
   background: var(--color-red);
-  color: var(--color-black);
+  color: #111111;
 }
 .btn-red:hover {
   background: #ff5252;
@@ -190,7 +190,7 @@ button {
 
 .btn-blue {
   background: var(--color-blue);
-  color: var(--color-black);
+  color: #111111;
 }
 .btn-blue:hover {
   background: #1e87f0;
@@ -198,7 +198,7 @@ button {
 
 .btn-black {
   background: var(--color-black);
-  color: var(--color-white);
+  color: #ffffff;
 }
 .btn-black:hover {
   background: #262626;
@@ -228,14 +228,14 @@ button {
   letter-spacing: 0.5px;
   border: var(--border-thin);
   box-shadow: var(--shadow-xs);
-  background: var(--color-white);
-  color: var(--color-black);
+  background: var(--surface-card);
+  color: var(--ink-text);
 }
 
-.badge-yellow { background: var(--color-yellow); }
-.badge-red    { background: var(--color-red); }
-.badge-blue   { background: var(--color-blue); }
-.badge-black  { background: var(--color-black); color: var(--color-white); }
+.badge-yellow { background: var(--color-yellow); color: #111111; }
+.badge-red    { background: var(--color-red); color: #111111; }
+.badge-blue   { background: var(--color-blue); color: #111111; }
+.badge-black  { background: var(--color-black); color: #ffffff; }
 
 /* Section Header Structure */
 .section-head {
@@ -2480,5 +2480,320 @@ button {
   color: var(--color-black);
   padding: 2px 10px;
   border: 2px solid #111111;
+}
+
+/* ==========================================================================
+   INK BLEED THEME TOGGLE BUTTON & VIEW TRANSITION SUPPORT
+   ========================================================================== */
+
+.theme-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: var(--color-yellow);
+  color: #111111;
+  border: var(--border-thick);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform var(--transition-snappy), box-shadow var(--transition-snappy), background-color 0.2s ease, color 0.2s ease;
+}
+
+.theme-toggle:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-md);
+}
+
+.theme-toggle:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-xs);
+}
+
+.theme-toggle__icon {
+  width: 22px;
+  height: 22px;
+  display: block;
+  overflow: visible;
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 2.1;
+  stroke-linecap: round;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-theme="dark"] .theme-toggle {
+  background: #1b1b28;
+  color: var(--color-yellow);
+  border-color: var(--ink-border);
+}
+
+html[data-theme="dark"] .theme-toggle__icon {
+  transform: rotate(-25deg);
+}
+
+.theme-toggle__rays line {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+}
+
+html[data-theme="dark"] .theme-toggle__rays line {
+  opacity: 0;
+  transform: scale(0.2) rotate(-60deg);
+}
+
+.theme-toggle__moon-cut {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: center;
+}
+
+html[data-theme="dark"] .theme-toggle__moon-cut {
+  transform: translate(-10.5px, 4px);
+}
+
+html[data-theme="dark"] .theme-toggle__body {
+  transform-origin: center;
+  transform: scale(1.22);
+}
+
+.theme-toggle__body {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Native View Transitions API overrides for Ink Bleed spread */
+::view-transition-group(root) {
+  animation-duration: 0s;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 2;
+}
+
+/* CSS fallback cross-fade (without View Transitions or with reduced motion) */
+html.theme-fade,
+html.theme-fade *,
+html.theme-fade *::before,
+html.theme-fade *::after {
+  transition:
+    background-color var(--theme-fade, 0.45s) ease,
+    border-color var(--theme-fade, 0.45s) ease,
+    color var(--theme-fade, 0.45s) ease,
+    fill var(--theme-fade, 0.45s) ease,
+    stroke var(--theme-fade, 0.45s) ease,
+    box-shadow var(--theme-fade, 0.45s) ease !important;
+}
+
+/* ==========================================================================
+   DARK MODE NEO-BRUTALIST OVERRIDES
+   ========================================================================== */
+
+html[data-theme="dark"] .site-header,
+html[data-theme="dark"] .mobile-drawer,
+html[data-theme="dark"] .hero-section.monumental-hero,
+html[data-theme="dark"] .hero-cards-section {
+  background-color: var(--surface-page);
+  color: var(--ink-text);
+}
+
+html[data-theme="dark"] .hero-giant-club-name {
+  color: #FAF7EE;
+  text-shadow: 10px 10px 0px var(--color-blue), 24px 24px 0px var(--color-yellow);
+}
+
+html[data-theme="dark"] .hero-giant-club-name .dot {
+  color: var(--color-red);
+  text-shadow: 10px 10px 0px var(--color-yellow);
+}
+
+html[data-theme="dark"] .section-desc,
+html[data-theme="dark"] .mission-text,
+html[data-theme="dark"] .portal-desc,
+html[data-theme="dark"] .pillar-desc,
+html[data-theme="dark"] .team-role,
+html[data-theme="dark"] .review-quote,
+html[data-theme="dark"] .review-author-role,
+html[data-theme="dark"] .footer-brand p {
+  color: var(--ink-soft) !important;
+}
+
+html[data-theme="dark"] .cards-hero-title {
+  color: var(--ink-text);
+}
+
+/* Keep dark ink inside bright yellow / red / blue / cream-highlight containers */
+html[data-theme="dark"] .highlight-yellow,
+html[data-theme="dark"] .highlight-red,
+html[data-theme="dark"] .highlight-blue,
+html[data-theme="dark"] .btn-yellow,
+html[data-theme="dark"] .btn-red,
+html[data-theme="dark"] .btn-blue,
+html[data-theme="dark"] .badge-yellow,
+html[data-theme="dark"] .badge-red,
+html[data-theme="dark"] .badge-blue,
+html[data-theme="dark"] .portal-card:hover,
+html[data-theme="dark"] .portal-card:hover .portal-desc,
+html[data-theme="dark"] .portal-card:hover .portal-title,
+html[data-theme="dark"] .portal-tag:not(.bg-black),
+html[data-theme="dark"] .mystery-card,
+html[data-theme="dark"] .mystery-card p,
+html[data-theme="dark"] .mystery-perk-item,
+html[data-theme="dark"] .review-form-card,
+html[data-theme="dark"] .review-form-card p,
+html[data-theme="dark"] .contact-form-card,
+html[data-theme="dark"] .contact-form-card label,
+html[data-theme="dark"] .stat-item:nth-child(2),
+html[data-theme="dark"] .stat-item:nth-child(3),
+html[data-theme="dark"] .stat-item:nth-child(4),
+html[data-theme="dark"] .winner-card .winner-header,
+html[data-theme="dark"] .faq-item.is-open .faq-question,
+html[data-theme="dark"] .nav-link:hover,
+html[data-theme="dark"] .nav-link.active,
+html[data-theme="dark"] .tilted-card__caption,
+html[data-theme="dark"] .filter-btn.active {
+  color: #111111 !important;
+}
+
+html[data-theme="dark"] .brutal-box[style*="var(--color-yellow)"],
+html[data-theme="dark"] .brutal-box[style*="var(--color-yellow)"] p,
+html[data-theme="dark"] .brutal-box[style*="var(--color-yellow)"] h3,
+html[data-theme="dark"] .brutal-box[style*="var(--color-blue)"],
+html[data-theme="dark"] .brutal-box[style*="var(--color-blue)"] p,
+html[data-theme="dark"] .brutal-box[style*="var(--color-red)"],
+html[data-theme="dark"] .brutal-box[style*="var(--color-red)"] p {
+  color: #111111 !important;
+}
+
+html[data-theme="dark"] .stat-item:nth-child(1) {
+  background: var(--surface-card);
+  color: var(--ink-text);
+  border-color: var(--ink-border);
+}
+
+html[data-theme="dark"] .btn-white {
+  background: var(--surface-card) !important;
+  color: var(--ink-text) !important;
+  border-color: var(--ink-border) !important;
+}
+
+html[data-theme="dark"] .btn-black,
+html[data-theme="dark"] .badge-black,
+html[data-theme="dark"] .college-tag-pill,
+html[data-theme="dark"] .section-tag,
+html[data-theme="dark"] .page-chapter-bar {
+  background: #1f1f2d;
+  color: var(--color-yellow);
+  border-color: var(--ink-border);
+}
+
+html[data-theme="dark"] .tilted-card__face,
+html[data-theme="dark"] .tilted-card__back,
+html[data-theme="dark"] .winner-card,
+html[data-theme="dark"] .speaker-box,
+html[data-theme="dark"] .review-card,
+html[data-theme="dark"] .faq-item,
+html[data-theme="dark"] .faq-question,
+html[data-theme="dark"] .contact-info-card,
+html[data-theme="dark"] .map-container,
+html[data-theme="dark"] .team-search-box,
+html[data-theme="dark"] .filter-btn {
+  background: var(--surface-card);
+  color: var(--ink-text);
+  border-color: var(--ink-border);
+}
+
+html[data-theme="dark"] .form-input,
+html[data-theme="dark"] .form-textarea,
+html[data-theme="dark"] .form-select {
+  background: #12121a;
+  color: var(--ink-text);
+  border-color: var(--ink-border);
+}
+
+html[data-theme="dark"] .review-stars {
+  color: var(--color-yellow);
+}
+
+html[data-theme="dark"] .star-btn,
+html[data-theme="dark"] .star-btn.selected {
+  color: #111111;
+}
+
+html[data-theme="dark"] .card-back-name,
+html[data-theme="dark"] .card-back-desc-box .desc-text {
+  color: var(--ink-text);
+}
+
+html[data-theme="dark"] .card-back-desc-box,
+html[data-theme="dark"] .team-photo-wrap,
+html[data-theme="dark"] .social-icon-btn,
+html[data-theme="dark"] .faq-answer,
+html[data-theme="dark"] .site-footer {
+  background: var(--surface-page-alt);
+  color: var(--ink-text);
+}
+
+html[data-theme="dark"] .card-back-desc-box .desc-label,
+html[data-theme="dark"] .comparison-dim-muted {
+  color: var(--ink-muted) !important;
+}
+
+html[data-theme="dark"] .comparison-highlight-cell {
+  background: var(--surface-highlight) !important;
+  color: var(--ink-text) !important;
+}
+
+html[data-theme="dark"] .dark-surface-copy,
+html[data-theme="dark"] .speaker-info-frame p,
+html[data-theme="dark"] .winner-body p,
+html[data-theme="dark"] .contact-info-card p,
+html[data-theme="dark"] .brutal-box[style*="var(--color-white)"] p {
+  color: var(--ink-soft) !important;
+}
+
+html[data-theme="dark"] table td[style*="color: #666"] {
+  color: var(--ink-muted) !important;
+}
+
+html[data-theme="dark"] table td[style*="background: #fffde7"] {
+  background: var(--surface-highlight) !important;
+  color: var(--ink-text) !important;
+}
+
+html[data-theme="dark"] .review-card[style*="background: #fff"] {
+  background: var(--surface-card) !important;
+  border-color: var(--ink-border) !important;
+}
+
+html[data-theme="dark"] .highlight-white {
+  background: #ffffff !important;
+  color: #111111 !important;
+}
+
+html[data-theme="dark"] .team-search-box input {
+  color: var(--ink-text);
+}
+
+html[data-theme="dark"] .card-back-header,
+html[data-theme="dark"] .card-back-footer {
+  border-color: var(--ink-border);
+}
+
+@media (max-width: 768px) {
+  html[data-theme="dark"] .hero-giant-club-name {
+    text-shadow: 4px 4px 0px var(--color-blue), 8px 8px 0px var(--color-yellow);
+  }
 }
 
