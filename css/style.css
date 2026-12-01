@@ -381,12 +381,14 @@ button {
   transform: translate(-1px, -1px);
 }
 
-.nav-link.active {
+.nav-link.active,
+.nav-link.active:hover {
   background: var(--color-blue);
   color: var(--color-black);
-  border: var(--border-thin);
-  box-shadow: var(--shadow-xs);
-  transform: translate(-1px, -1px);
+  font-weight: 800;
+  border: var(--border-mid);
+  box-shadow: var(--shadow-sm);
+  transform: translate(-2px, -2px);
 }
 
 .nav-actions {

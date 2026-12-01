@@ -779,6 +779,8 @@ function initNavigationHighlight() {
   }
 
   let currentActiveId = '';
+  let scrollTargetLock = null;
+  let lockTimeout = null;
   let ticking = false;
 
   function setActiveNav(sectionId) {
@@ -797,29 +799,46 @@ function initNavigationHighlight() {
     });
   }
 
+  function clearLock() {
+    scrollTargetLock = null;
+    if (lockTimeout) {
+      clearTimeout(lockTimeout);
+      lockTimeout = null;
+    }
+  }
+
   function updateActiveSection() {
     ticking = false;
+
     const scrollY = window.pageYOffset || document.documentElement.scrollTop;
     const docHeight = document.documentElement.scrollHeight;
     const winHeight = window.innerHeight;
-
-    // If scrolled near the bottom of the document, highlight the final page section
-    if (winHeight + scrollY >= docHeight - 40) {
-      const lastSection = sections[sections.length - 1];
-      setActiveNav(lastSection.getAttribute('data-section'));
-      return;
-    }
-
     const headerHeight = siteHeader ? siteHeader.offsetHeight : 80;
-    const triggerOffset = headerHeight + 140;
+
+    // Trigger highlight as soon as a section reaches the upper-middle of the viewport
+    const triggerOffset = Math.max(headerHeight + 90, winHeight * 0.45);
 
     let activeId = sections[0].getAttribute('data-section');
-    for (const section of sections) {
-      const rect = section.getBoundingClientRect();
-      if (rect.top <= triggerOffset) {
-        activeId = section.getAttribute('data-section');
+    if (winHeight + scrollY >= docHeight - 60) {
+      activeId = sections[sections.length - 1].getAttribute('data-section');
+    } else {
+      for (const section of sections) {
+        const rect = section.getBoundingClientRect();
+        if (rect.top <= triggerOffset) {
+          activeId = section.getAttribute('data-section');
+        } else {
+          break;
+        }
+      }
+    }
+
+    // While programmatic smooth scroll is still travelling, keep clicked nav highlighted
+    if (scrollTargetLock) {
+      if (activeId === scrollTargetLock) {
+        clearLock();
       } else {
-        break;
+        setActiveNav(scrollTargetLock);
+        return;
       }
     }
 
@@ -834,8 +853,11 @@ function initNavigationHighlight() {
 
       if (hash === '#home') {
         e.preventDefault();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        scrollTargetLock = 'home';
+        clearTimeout(lockTimeout);
+        lockTimeout = setTimeout(clearLock, 950);
         setActiveNav('home');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
         if (history.replaceState) history.replaceState(null, '', '#home');
         return;
       }
@@ -844,11 +866,19 @@ function initNavigationHighlight() {
       if (targetEl) {
         const sectionEl = targetEl.closest('.scroll-page[data-section]');
         if (sectionEl) {
-          setActiveNav(sectionEl.getAttribute('data-section'));
+          const targetId = sectionEl.getAttribute('data-section');
+          scrollTargetLock = targetId;
+          clearTimeout(lockTimeout);
+          lockTimeout = setTimeout(clearLock, 950);
+          setActiveNav(targetId);
         }
       }
     });
   });
+
+  // Cancel smooth-scroll lock immediately if the user scrolls manually
+  window.addEventListener('wheel', clearLock, { passive: true });
+  window.addEventListener('touchstart', clearLock, { passive: true });
 
   window.addEventListener('scroll', () => {
     if (!ticking) {
