@@ -1957,6 +1957,7 @@ button {
   top: 100px;
 }
 
+.review-form-card h2,
 .review-form-card h3 {
   font-size: 1.5rem;
   font-weight: 900;
