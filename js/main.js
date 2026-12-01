@@ -250,7 +250,7 @@ function initLightbox() {
 
   const closeModal = () => {
     modal.classList.remove('is-open');
-    lightboxImg.src = '';
+    lightboxImg.src = 'images/logo.png';
   };
 
   if (closeBtn) closeBtn.addEventListener('click', closeModal);
