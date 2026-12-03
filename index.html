@@ -10,17 +10,40 @@
     (function () {
       try {
         var saved = localStorage.getItem('nexcell-theme');
-        if (saved === 'dark' || saved === 'light') {
-          document.documentElement.dataset.theme = saved;
-        } else {
-          document.documentElement.dataset.theme = 'light';
-        }
-      } catch (e) {}
+        document.documentElement.dataset.theme = saved === 'dark' ? 'dark' : 'light';
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
     })();
   </script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <!-- Floating Theme Toggle for Initial Hero Fold (yields cleanly once navbar slides in) -->
+  <button
+    class="theme-toggle floating-theme-toggle"
+    id="floatingThemeToggle"
+    type="button"
+    aria-label="Toggle dark mode"
+    aria-pressed="false"
+    title="Toggle dark mode (T)"
+    data-ink-live
+  >
+    <svg class="theme-toggle__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <path class="theme-toggle__body" d="M12 7a5 5 0 1 1 0 10a5 5 0 1 1 0-10z" />
+      <g class="theme-toggle__rays">
+        <line x1="12" y1="1.5" x2="12" y2="3.5" />
+        <line x1="12" y1="20.5" x2="12" y2="22.5" />
+        <line x1="1.5" y1="12" x2="3.5" y2="12" />
+        <line x1="20.5" y1="12" x2="22.5" y2="12" />
+        <line x1="4.58" y1="4.58" x2="6" y2="6" />
+        <line x1="18" y1="18" x2="19.42" y2="19.42" />
+        <line x1="4.58" y1="19.42" x2="6" y2="18" />
+        <line x1="18" y1="6" x2="19.42" y2="4.58" />
+      </g>
+    </svg>
+  </button>
 
   <!-- ==================== HEADER & NAVBAR (REVEALS AS TAPE PULLS BACK) ==================== -->
   <header class="site-header reveal-on-tape" id="siteHeader">
@@ -43,22 +66,18 @@
         </ul>
 
         <div class="nav-actions">
+          <a href="#submit" class="btn-brutal nav-cta-btn">Leave a Review ★</a>
           <button
             class="theme-toggle"
-            id="theme-toggle"
+            id="themeToggle"
             type="button"
             aria-label="Toggle dark mode"
             aria-pressed="false"
-            title="Toggle light/dark mode (T)"
+            title="Toggle dark mode (T)"
+            data-ink-live
           >
             <svg class="theme-toggle__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-              <defs>
-                <mask id="theme-moon-mask">
-                  <rect x="0" y="0" width="24" height="24" fill="white" />
-                  <circle class="theme-toggle__moon-cut" cx="27" cy="5" r="7.5" fill="black" />
-                </mask>
-              </defs>
-              <circle class="theme-toggle__body" cx="12" cy="12" r="5" mask="url(#theme-moon-mask)" />
+              <path class="theme-toggle__body" d="M12 7a5 5 0 1 1 0 10a5 5 0 1 1 0-10z" />
               <g class="theme-toggle__rays">
                 <line x1="12" y1="1.5" x2="12" y2="3.5" />
                 <line x1="12" y1="20.5" x2="12" y2="22.5" />
@@ -71,7 +90,6 @@
               </g>
             </svg>
           </button>
-          <a href="#submit" class="btn-brutal nav-cta-btn">Leave a Review ★</a>
           <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
             <span></span>
             <span></span>
@@ -282,7 +300,7 @@
 
           <a href="#contact" class="portal-card brutal-box">
             <div class="portal-header">
-              <span class="portal-tag bg-black" style="color: #fff;">BANGALORE</span>
+              <span class="portal-tag bg-black">BANGALORE</span>
               <span class="portal-arrow">➔</span>
             </div>
             <h3 class="portal-title">CAMPUS DESK</h3>
@@ -318,19 +336,19 @@
             <h3 style="font-size: 1.8rem; font-weight: 800; text-transform: uppercase; margin-bottom: 16px;">
               A Campus Launchpad for Fearless Builders
             </h3>
-            <p style="font-size: 1.05rem; line-height: 1.7; margin-bottom: 18px; color: #222;">
+            <p style="font-size: 1.05rem; line-height: 1.7; margin-bottom: 18px; color: var(--color-ink-soft);">
               Most college programs treat startups as an academic thesis — endless slide decks and textbook case studies. At <strong>NexCell</strong>, we believe entrepreneurship is a contact sport. You don’t learn to build a product by reading about it; you learn by identifying painful problems, hacking prototypes in 48 hours, and pitching to real founders.
             </p>
-            <p style="font-size: 1.05rem; line-height: 1.7; color: #222;">
+            <p style="font-size: 1.05rem; line-height: 1.7; color: var(--color-ink-soft);">
               Headquartered at <strong>Mirai School of Technology</strong> on the Rathinam Bangalore campus, we provide the physical infrastructure, founder mentorship network, and venture-grade arena required to turn raw passion into investable ventures.
             </p>
           </div>
 
-          <div class="brutal-box" style="padding: 20px; background: var(--color-yellow);">
+          <div class="brutal-box accent-surface" style="padding: 20px; background: var(--color-yellow);">
             <div class="hero-image-frame" style="height: 340px;">
               <img src="images/hero_networking.jpg" alt="NexCell Event Networking Session" style="height: 100%; object-fit: cover;">
             </div>
-            <div style="margin-top: 16px; font-family: var(--font-mono); font-weight: 700; font-size: 0.85rem; text-align: center;">
+            <div style="margin-top: 16px; font-family: var(--font-mono); font-weight: 700; font-size: 0.85rem; text-align: center; color: var(--color-accent-text);">
               ⚡ LIVE NETWORKING &amp; MENTORSHIP AT NEXCELL ARENAS
             </div>
           </div>
@@ -405,32 +423,32 @@
 
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px;">
             <div class="brutal-box" style="padding: 24px; background: var(--color-white);">
-              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: #b91c1c; margin-bottom: 8px;">STEP 01</div>
+              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-step-red); margin-bottom: 8px;">STEP 01</div>
               <h3 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px;">Ideation</h3>
-              <p style="font-size: 0.9rem; color: #444;">Uncovering high-friction problems through domain audits and consumer pain points.</p>
+              <p style="font-size: 0.9rem; color: var(--color-muted);">Uncovering high-friction problems through domain audits and consumer pain points.</p>
             </div>
 
-            <div class="brutal-box" style="padding: 24px; background: var(--color-yellow);">
-              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-black); margin-bottom: 8px;">STEP 02</div>
-              <h3 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px;">Validation</h3>
+            <div class="brutal-box accent-surface" style="padding: 24px; background: var(--color-yellow);">
+              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-accent-text); margin-bottom: 8px;">STEP 02</div>
+              <h3 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px; color: var(--color-accent-text);">Validation</h3>
               <p style="font-size: 0.9rem; color: #222;">Conducting user interviews, smoke tests, and customer discovery surveys.</p>
             </div>
 
-            <div class="brutal-box" style="padding: 24px; background: var(--color-blue);">
-              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-black); margin-bottom: 8px;">STEP 03</div>
-              <h3 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px;">Prototyping</h3>
+            <div class="brutal-box accent-surface" style="padding: 24px; background: var(--color-blue);">
+              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-accent-text); margin-bottom: 8px;">STEP 03</div>
+              <h3 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px; color: var(--color-accent-text);">Prototyping</h3>
               <p style="font-size: 0.9rem; color: #111;">Building clickable MVPs, codebases, and AI-powered product demos in 48-hour sprints.</p>
             </div>
 
-            <div class="brutal-box" style="padding: 24px; background: var(--color-red);">
-              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-black); margin-bottom: 8px;">STEP 04</div>
-              <h3 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px;">Shark Arena</h3>
+            <div class="brutal-box accent-surface" style="padding: 24px; background: var(--color-red);">
+              <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-accent-text); margin-bottom: 8px;">STEP 04</div>
+              <h3 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px; color: var(--color-accent-text);">Shark Arena</h3>
               <p style="font-size: 0.9rem; color: #111;">Pitching live to industry leaders, angel investors, and venture founders under pressure.</p>
             </div>
 
-            <div class="brutal-box" style="padding: 24px; background: var(--color-black); color: var(--color-white);">
+            <div class="brutal-box dark-surface-box" style="padding: 24px;">
               <div style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 900; color: var(--color-yellow); margin-bottom: 8px;">STEP 05</div>
-              <h3 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px; color: var(--color-white);">Incubation</h3>
+              <h3 style="font-size: 1.15rem; font-weight: 800; text-transform: uppercase; margin-bottom: 8px; color: var(--color-dark-surface-text);">Incubation</h3>
               <p style="font-size: 0.9rem; color: #ccc;">Securing micro-grants, legal structuring, and fast-tracked accelerator referrals.</p>
             </div>
           </div>
@@ -449,32 +467,32 @@
           <div class="brutal-box" style="overflow-x: auto; padding: 12px; background: var(--color-white);">
             <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 1rem;">
               <thead>
-                <tr style="background: var(--color-black); color: var(--color-white); font-family: var(--font-mono); font-size: 0.85rem;">
+                <tr class="dark-surface-box" style="font-family: var(--font-mono); font-size: 0.85rem;">
                   <th style="padding: 18px 24px; border: var(--border-thin);">DIMENSION</th>
                   <th style="padding: 18px 24px; border: var(--border-thin);">GENERIC COLLEGE CLUBS</th>
-                  <th style="padding: 18px 24px; border: var(--border-thin); background: var(--color-yellow); color: var(--color-black);">NEXCELL CLUB</th>
+                  <th style="padding: 18px 24px; border: var(--border-thin); background: var(--color-yellow); color: var(--color-accent-text);">NEXCELL CLUB</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td style="padding: 18px 24px; font-weight: 800; border: var(--border-thin);">Format</td>
-                  <td style="padding: 18px 24px; border: var(--border-thin); color: #666;">Boring classroom lectures &amp; theoretical PPTs</td>
-                  <td style="padding: 18px 24px; font-weight: 700; border: var(--border-thin); background: #fffde7;">Hands-on hackathons, live MVPs &amp; pitch battles</td>
+                  <td class="comparison-muted-cell" style="padding: 18px 24px; border: var(--border-thin);">Boring classroom lectures &amp; theoretical PPTs</td>
+                  <td class="comparison-highlight-cell" style="padding: 18px 24px; font-weight: 700; border: var(--border-thin);">Hands-on hackathons, live MVPs &amp; pitch battles</td>
                 </tr>
                 <tr>
                   <td style="padding: 18px 24px; font-weight: 800; border: var(--border-thin);">Guest Speakers</td>
-                  <td style="padding: 18px 24px; border: var(--border-thin); color: #666;">Motivational influencers with generic advice</td>
-                  <td style="padding: 18px 24px; font-weight: 700; border: var(--border-thin); background: #fffde7;">Scale-stage founders (e.g. Ankur Jain of Sunstone &amp; Hostelfund)</td>
+                  <td class="comparison-muted-cell" style="padding: 18px 24px; border: var(--border-thin);">Motivational influencers with generic advice</td>
+                  <td class="comparison-highlight-cell" style="padding: 18px 24px; font-weight: 700; border: var(--border-thin);">Scale-stage founders (e.g. Ankur Jain of Sunstone &amp; Hostelfund)</td>
                 </tr>
                 <tr>
                   <td style="padding: 18px 24px; font-weight: 800; border: var(--border-thin);">Deliverables</td>
-                  <td style="padding: 18px 24px; border: var(--border-thin); color: #666;">Theoretical business plan PDFs</td>
-                  <td style="padding: 18px 24px; font-weight: 700; border: var(--border-thin); background: #fffde7;">Functional software / hardware prototypes built with modern AI stacks</td>
+                  <td class="comparison-muted-cell" style="padding: 18px 24px; border: var(--border-thin);">Theoretical business plan PDFs</td>
+                  <td class="comparison-highlight-cell" style="padding: 18px 24px; font-weight: 700; border: var(--border-thin);">Functional software / hardware prototypes built with modern AI stacks</td>
                 </tr>
                 <tr>
                   <td style="padding: 18px 24px; font-weight: 800; border: var(--border-thin);">Community</td>
-                  <td style="padding: 18px 24px; border: var(--border-thin); color: #666;">Inactive WhatsApp groups</td>
-                  <td style="padding: 18px 24px; font-weight: 700; border: var(--border-thin); background: #fffde7;">39+ core builders actively shipping projects together</td>
+                  <td class="comparison-muted-cell" style="padding: 18px 24px; border: var(--border-thin);">Inactive WhatsApp groups</td>
+                  <td class="comparison-highlight-cell" style="padding: 18px 24px; font-weight: 700; border: var(--border-thin);">39+ core builders actively shipping projects together</td>
                 </tr>
               </tbody>
             </table>
@@ -485,7 +503,7 @@
       <!-- CTA BANNER -->
       <div style="padding: 40px 0 80px;">
         <div class="container">
-          <div class="brutal-box" style="background: var(--color-blue); padding: 48px; text-align: center;">
+          <div class="brutal-box accent-surface" style="background: var(--color-blue); padding: 48px; text-align: center;">
             <h2 style="font-size: 2.2rem; font-weight: 900; text-transform: uppercase; margin-bottom: 14px;">
               READY TO JOIN THE BUILDERS?
             </h2>
@@ -612,7 +630,7 @@
                 </div>
                 <div>
                   <h4 style="font-size: 1.2rem; font-weight: 800; text-transform: uppercase;">Ankur Jain</h4>
-                  <p style="font-family: var(--font-mono); font-size: 0.85rem; color: #444; font-weight: 700;">
+                  <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--color-muted); font-weight: 700;">
                     Founder @ Sunstone &amp; HOSTELFUND
                   </p>
                   <div class="speaker-badges-list">
@@ -684,7 +702,7 @@
                 <div class="winner-body">
                   <div class="winner-team-name">Team Navras</div>
                   <div class="winner-prize">Runner-up Award &amp; Incubation Mentorship</div>
-                  <p style="font-size: 0.95rem; color: #444; line-height: 1.5;">
+                  <p style="font-size: 0.95rem; color: var(--color-muted); line-height: 1.5;">
                     Recognized for their innovative solution addressing cultural media preservation and user engagement using modern machine learning frameworks.
                   </p>
                 </div>
@@ -702,7 +720,7 @@
                 <div class="winner-body">
                   <div class="winner-team-name">Team Sip&amp;Go</div>
                   <div class="winner-prize">Grand Trophy · Cash Prize · Angel Fast-track</div>
-                  <p style="font-size: 0.95rem; color: #222; line-height: 1.5;">
+                  <p style="font-size: 0.95rem; color: var(--color-ink-soft); line-height: 1.5;">
                     Pitched a seamless smart vending and automated beverage dispensing ecosystem that blew the shark panel away with a live functional MVP demo!
                   </p>
                 </div>
@@ -720,7 +738,7 @@
                 <div class="winner-body">
                   <div class="winner-team-name">Team Zero Margin</div>
                   <div class="winner-prize">Second Runner-up &amp; Founder Microgrant</div>
-                  <p style="font-size: 0.95rem; color: #444; line-height: 1.5;">
+                  <p style="font-size: 0.95rem; color: var(--color-muted); line-height: 1.5;">
                     Engineered an inventory optimization platform for campus-adjacent micro-retailers to eliminate deadstock and optimize purchasing power.
                   </p>
                 </div>
@@ -1448,7 +1466,7 @@
       <!-- Join Banner -->
       <div style="padding: 60px 0 80px;">
         <div class="container">
-          <div class="brutal-box" style="background: var(--color-red); padding: 48px; text-align: center;">
+          <div class="brutal-box accent-surface" style="background: var(--color-red); padding: 48px; text-align: center;">
             <span class="badge-brutal badge-black" style="margin-bottom: 14px;">RECRUITMENT</span>
             <h2 style="font-size: 2.2rem; font-weight: 900; text-transform: uppercase; margin-bottom: 12px;">
               WANT TO BUILD WITH THIS SQUAD?
@@ -1531,7 +1549,7 @@
             <!-- Live Preview of User Review -->
             <div style="margin-top: 20px;">
               <span class="preview-badge">LIVE INTERACTIVE CARD PREVIEW</span>
-              <div class="review-card" style="background: #fff; border: 3px dashed #111; margin-top: 10px;">
+              <div class="review-card" style="background: var(--color-white); border: 3px dashed var(--color-border); margin-top: 10px;">
                 <div id="previewStars" class="review-stars">★★★★★</div>
                 <p id="previewText" class="review-quote">"Start typing in the form to see your review card appear here in real-time..."</p>
                 <div class="review-author-box">
@@ -1682,7 +1700,7 @@
               <div class="channel-icon-box bg-yellow">📍</div>
               <div>
                 <h4 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Campus Location</h4>
-                <p style="font-size: 0.95rem; color: #333; line-height: 1.5; margin-top: 4px;">
+                <p style="font-size: 0.95rem; color: var(--color-ink-soft); line-height: 1.5; margin-top: 4px;">
                   Survey No. 137, Doddakammanahalli Main Rd, Ramanshree Nagar, Bengaluru, Karnataka 560076, India.
                 </p>
                 <a href="https://google.com/maps/place/Rathinam+Institutions/@12.8580278,77.6023582,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae6b20ff8b9163:0x408dadb3874c45cc!8m2!3d12.8580278!4d77.6049331!16s%2Fg%2F11vhk5q5lm" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 6px; font-weight: 700; text-decoration: underline;">
@@ -1695,7 +1713,7 @@
               <div class="channel-icon-box bg-blue">✉️</div>
               <div>
                 <h4 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Official Email</h4>
-                <p style="font-size: 0.95rem; color: #333; margin-top: 4px;">
+                <p style="font-size: 0.95rem; color: var(--color-ink-soft); margin-top: 4px;">
                   For sponsorship, partnerships &amp; student inquiries:
                 </p>
                 <a href="mailto:nexcell_rathinam@msot.org" style="font-family: var(--font-mono); font-weight: 700; font-size: 1rem; color: var(--color-black); text-decoration: underline;">
@@ -1853,6 +1871,8 @@
     </div>
   </footer>
 
+  <script src="js/html2canvas.min.js" defer></script>
+  <script src="js/inkTheme.js" defer></script>
   <script src="js/main.js"></script>
 </body>
 </html>

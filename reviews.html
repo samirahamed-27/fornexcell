@@ -10,8 +10,10 @@
     (function () {
       try {
         var saved = localStorage.getItem('nexcell-theme');
-        document.documentElement.dataset.theme = (saved === 'dark' || saved === 'light') ? saved : 'light';
-      } catch (e) {}
+        document.documentElement.dataset.theme = saved === 'dark' ? 'dark' : 'light';
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
     })();
   </script>
   <link rel="stylesheet" href="css/style.css">
@@ -39,14 +41,15 @@
         </ul>
 
         <div class="nav-actions">
-          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle light/dark mode (T)">
+          <a href="#submit" class="btn-brutal nav-cta-btn">Write a Review ★</a>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle dark mode (T)" data-ink-live>
             <svg class="theme-toggle__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-              <defs><mask id="theme-moon-mask"><rect x="0" y="0" width="24" height="24" fill="white" /><circle class="theme-toggle__moon-cut" cx="27" cy="5" r="7.5" fill="black" /></mask></defs>
-              <circle class="theme-toggle__body" cx="12" cy="12" r="5" mask="url(#theme-moon-mask)" />
-              <g class="theme-toggle__rays"><line x1="12" y1="1.5" x2="12" y2="3.5" /><line x1="12" y1="20.5" x2="12" y2="22.5" /><line x1="1.5" y1="12" x2="3.5" y2="12" /><line x1="20.5" y1="12" x2="22.5" y2="12" /><line x1="4.58" y1="4.58" x2="6" y2="6" /><line x1="18" y1="18" x2="19.42" y2="19.42" /><line x1="4.58" y1="19.42" x2="6" y2="18" /><line x1="18" y1="6" x2="19.42" y2="4.58" /></g>
+              <path class="theme-toggle__body" d="M12 7a5 5 0 1 1 0 10a5 5 0 1 1 0-10z" />
+              <g class="theme-toggle__rays">
+                <line x1="12" y1="1.5" x2="12" y2="3.5" /><line x1="12" y1="20.5" x2="12" y2="22.5" /><line x1="1.5" y1="12" x2="3.5" y2="12" /><line x1="20.5" y1="12" x2="22.5" y2="12" /><line x1="4.58" y1="4.58" x2="6" y2="6" /><line x1="18" y1="18" x2="19.42" y2="19.42" /><line x1="4.58" y1="19.42" x2="6" y2="18" /><line x1="18" y1="6" x2="19.42" y2="4.58" />
+              </g>
             </svg>
           </button>
-          <a href="#submit" class="btn-brutal nav-cta-btn">Write a Review ★</a>
           <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
             <span></span>
             <span></span>
@@ -153,7 +156,7 @@
             <!-- Live Preview of User Review -->
             <div style="margin-top: 20px;">
               <span class="preview-badge">LIVE INTERACTIVE CARD PREVIEW</span>
-              <div class="review-card" style="background: #fff; border: 3px dashed #111; margin-top: 10px;">
+              <div class="review-card" style="background: var(--color-white); border: 3px dashed var(--color-border); margin-top: 10px;">
                 <div id="previewStars" class="review-stars">★★★★★</div>
                 <p id="previewText" class="review-quote">"Start typing in the form to see your review card appear here in real-time..."</p>
                 <div class="review-author-box">
@@ -169,7 +172,7 @@
 
           <!-- Right Column: Form Card -->
           <div id="submit" class="review-form-card">
-            <h2>SHARE YOUR EXPERIENCE</h2>
+            <h3>SHARE YOUR EXPERIENCE</h3>
             <p style="font-size: 0.95rem; font-weight: 600; margin-bottom: 20px; color: #222;">
               Help us build a better club. Reviews are forwarded directly to our core leadership team.
             </p>
@@ -336,6 +339,8 @@
     </div>
   </footer>
 
+  <script src="js/html2canvas.min.js" defer></script>
+  <script src="js/inkTheme.js" defer></script>
   <script src="js/main.js"></script>
 </body>
 </html>

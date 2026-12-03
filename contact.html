@@ -10,8 +10,10 @@
     (function () {
       try {
         var saved = localStorage.getItem('nexcell-theme');
-        document.documentElement.dataset.theme = (saved === 'dark' || saved === 'light') ? saved : 'light';
-      } catch (e) {}
+        document.documentElement.dataset.theme = saved === 'dark' ? 'dark' : 'light';
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
     })();
   </script>
   <link rel="stylesheet" href="css/style.css">
@@ -39,14 +41,15 @@
         </ul>
 
         <div class="nav-actions">
-          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle light/dark mode (T)">
+          <a href="reviews.html" class="btn-brutal nav-cta-btn">Leave a Review ★</a>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle dark mode (T)" data-ink-live>
             <svg class="theme-toggle__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-              <defs><mask id="theme-moon-mask"><rect x="0" y="0" width="24" height="24" fill="white" /><circle class="theme-toggle__moon-cut" cx="27" cy="5" r="7.5" fill="black" /></mask></defs>
-              <circle class="theme-toggle__body" cx="12" cy="12" r="5" mask="url(#theme-moon-mask)" />
-              <g class="theme-toggle__rays"><line x1="12" y1="1.5" x2="12" y2="3.5" /><line x1="12" y1="20.5" x2="12" y2="22.5" /><line x1="1.5" y1="12" x2="3.5" y2="12" /><line x1="20.5" y1="12" x2="22.5" y2="12" /><line x1="4.58" y1="4.58" x2="6" y2="6" /><line x1="18" y1="18" x2="19.42" y2="19.42" /><line x1="4.58" y1="19.42" x2="6" y2="18" /><line x1="18" y1="6" x2="19.42" y2="4.58" /></g>
+              <path class="theme-toggle__body" d="M12 7a5 5 0 1 1 0 10a5 5 0 1 1 0-10z" />
+              <g class="theme-toggle__rays">
+                <line x1="12" y1="1.5" x2="12" y2="3.5" /><line x1="12" y1="20.5" x2="12" y2="22.5" /><line x1="1.5" y1="12" x2="3.5" y2="12" /><line x1="20.5" y1="12" x2="22.5" y2="12" /><line x1="4.58" y1="4.58" x2="6" y2="6" /><line x1="18" y1="18" x2="19.42" y2="19.42" /><line x1="4.58" y1="19.42" x2="6" y2="18" /><line x1="18" y1="6" x2="19.42" y2="4.58" />
+              </g>
             </svg>
           </button>
-          <a href="reviews.html" class="btn-brutal nav-cta-btn">Leave a Review ★</a>
           <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
             <span></span>
             <span></span>
@@ -115,8 +118,8 @@
             <div class="contact-channel">
               <div class="channel-icon-box bg-yellow">📍</div>
               <div>
-                <h3 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Campus Location</h3>
-                <p style="font-size: 0.95rem; color: #333; line-height: 1.5; margin-top: 4px;">
+                <h4 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Campus Location</h4>
+                <p style="font-size: 0.95rem; color: var(--color-ink-soft); line-height: 1.5; margin-top: 4px;">
                   Survey No. 137, Doddakammanahalli Main Rd, Ramanshree Nagar, Bengaluru, Karnataka 560076, India.
                 </p>
                 <a href="https://google.com/maps/place/Rathinam+Institutions/@12.8580278,77.6023582,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae6b20ff8b9163:0x408dadb3874c45cc!8m2!3d12.8580278!4d77.6049331!16s%2Fg%2F11vhk5q5lm" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 6px; font-weight: 700; text-decoration: underline;">
@@ -128,8 +131,8 @@
             <div class="contact-channel">
               <div class="channel-icon-box bg-blue">✉️</div>
               <div>
-                <h3 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Official Email</h3>
-                <p style="font-size: 0.95rem; color: #333; margin-top: 4px;">
+                <h4 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Official Email</h4>
+                <p style="font-size: 0.95rem; color: var(--color-ink-soft); margin-top: 4px;">
                   For sponsorship, partnerships &amp; student inquiries:
                 </p>
                 <a href="mailto:nexcell_rathinam@msot.org" style="font-family: var(--font-mono); font-weight: 700; font-size: 1rem; color: var(--color-black); text-decoration: underline;">
@@ -141,7 +144,7 @@
             <div class="contact-channel">
               <div class="channel-icon-box bg-red">🤝</div>
               <div>
-                <h3 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Community Channels</h3>
+                <h4 style="font-size: 1.05rem; font-weight: 800; text-transform: uppercase;">Community Channels</h4>
                 <div style="display: flex; gap: 10px; margin-top: 8px;">
                   <a href="https://www.linkedin.com/company/nexcellclub/" target="_blank" rel="noopener noreferrer" class="btn-brutal btn-sm btn-yellow">
                     LinkedIn Page
@@ -274,6 +277,8 @@
     </div>
   </footer>
 
+  <script src="js/html2canvas.min.js" defer></script>
+  <script src="js/inkTheme.js" defer></script>
   <script src="js/main.js"></script>
 </body>
 </html>
