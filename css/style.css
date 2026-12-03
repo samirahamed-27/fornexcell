@@ -621,12 +621,12 @@ html.theme-fade *::after {
    ========================================================================== */
 
 .ticker-banner {
-  background: var(--color-black);
-  color: var(--color-white);
+  background: var(--color-dark-surface);
+  color: var(--color-dark-surface-text);
   border-bottom: var(--border-thick);
   overflow: hidden;
   white-space: nowrap;
-  padding: 12px 0;
+  padding: 12px 16px;
   user-select: none;
 }
 
@@ -2003,9 +2003,6 @@ html.theme-fade *::after {
   position: relative;
   z-index: 15;
 }
-  flex-grow: 1;
-  justify-content: space-between;
-}
 
 .team-name {
   font-size: 1.25rem;
@@ -2131,6 +2128,7 @@ html[data-theme='dark'] .review-stars {
   top: 100px;
 }
 
+.review-form-card h2,
 .review-form-card h3 {
   font-size: 1.5rem;
   font-weight: 900;
